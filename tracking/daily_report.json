@@ -1,13 +1,31 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-11-30",
+  "run_timestamp_utc": "2026-12-01T04:59:55Z",
+  "window_start_utc": "2026-11-30T04:59:55Z",
+  "window_end_utc": "2026-12-01T04:59:55Z",
+  "note": "Channel IDs used exactly as supplied in the task prompt; all 8 resolved correctly via channels.list to their expected channel titles. Videos retrieved via search.list(order=date, type=video, publishedAfter=window_start). New videos found for SandeepSwadia (1), PaulJLipsky (1), futurepedia_io (1), LibertyHangout (1), and TheTravelingClatt (8); no new videos for Kanaju, natefriedman, and NickShirley in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "f9KUgr9kFWg",
+          "title": "You don't need the perfect version of you. You are just enough.",
+          "published_at": "2026-11-30T17:15:14Z",
+          "url": "https://www.youtube.com/watch?v=f9KUgr9kFWg",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This short upload from Sandeep Swadia is a brief, title-card-style motivational message rather than a tutorial or news piece; the on-platform description adds nothing beyond a general subscribe prompt, so the title itself carries the video's content.",
+            "The message centers on self-acceptance: reassuring viewers that they do not need to wait for a \"perfect version\" of themselves before they are worthy or ready, a common theme in short-form inspirational content aimed at building confidence.",
+            "No AI tool, model, or product is mentioned anywhere in the title or description, consistent with this channel's typical short-form personal-development clips rather than tech or AI commentary."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +33,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "tZFwxWID-qE",
+          "title": "5 Genius Ways People Are Using AI Right Now",
+          "published_at": "2026-11-30T14:00:10Z",
+          "url": "https://www.youtube.com/watch?v=tZFwxWID-qE",
+          "ai_tech_id": "Multiple (Claude, ChatGPT, Grok, other)",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky, sponsored this episode by Gamma, runs through five practical ways people are putting AI to work, following a chaptered format (Build Custom Apps, Cut AI Slop, Reduce Screen Time, Save Money, Outsource the Right Thinking) that ends with a dedicated Claude Whiteboards segment.",
+            "Alongside the Gamma 5 demo that anchors the \"custom apps\" chapter, the video name-checks xAI's Grok Bot and Meta Muse for content creation, and OpenAI's ChatGPT for reducing screen time and saving money, before closing with roughly five minutes on Anthropic's Claude Whiteboards as a way to turn ideas into action.",
+            "True to this channel's recurring AI-news-roundup format, the episode treats no single vendor as the headline story, instead stitching together short, timestamped demos across Gamma, Grok, Meta, ChatGPT, and Claude into one five-tip structure."
           ]
         }
       ]
@@ -33,63 +51,148 @@
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "FYlWuZApV8s",
+          "title": "These 8 New Features Completely Change How You Use Claude",
+          "published_at": "2026-11-30T16:10:54Z",
+          "url": "https://www.youtube.com/watch?v=FYlWuZApV8s",
+          "ai_tech_id": "Claude",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Futurepedia walks through Claude's Artifacts tab, which now ships with eight built-in artifact types the host argues can replace standalone software people already pay for, covering Docs, Slides, Design, Sheets, Data, Whiteboards, Motion, and fully custom artifacts in sequence.",
+            "The video demonstrates how each artifact type is used inside a normal Claude chat, shows the new option to install an artifact as a desktop app, explains what is available on Claude's free plan versus paid tiers, and highlights how artifacts can feed into one another, such as turning a Doc directly into a Slides deck.",
+            "The episode is entirely focused on Claude's own feature set with no other AI vendor discussed, fitting Futurepedia's practical, feature-walkthrough format aimed at viewers who already use Claude and want to get more out of it."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "CSIzNbjjbDE",
+          "title": "Liberals HATE Universal Healthcare If I Call It TrumpCare",
+          "published_at": "2026-12-01T00:15:07Z",
+          "url": "https://www.youtube.com/watch?v=CSIzNbjjbDE",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Host Kaitlin Bennett (credited in the description as \"Kaitlin\") pitches the concept of universal healthcare to self-identified liberals while rebranding it as \"TrumpCare,\" filming their reactions as a man-on-the-street-style political stunt video.",
+            "Per the description, the interviewees' tone and stated opinions shift once they learn the policy is associated with the Trump name rather than their own political side, which is the video's core comedic/political \"gotcha\" premise.",
+            "There is no AI tool, model, or product referenced anywhere in the title or description; the video is political commentary and merchandise promotion, consistent with Liberty Hangout's regular content format."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "3DdFZpnkWlw",
+          "title": "He Makes A Shocking Revelation About This Land.",
+          "published_at": "2026-12-01T02:00:38Z",
+          "url": "https://www.youtube.com/watch?v=3DdFZpnkWlw",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This upload carries no video description, so the only content signal available is the title, which promises an interview subject making a \"shocking revelation\" about a piece of land, likely tied to the Middle East/Israel commentary this channel regularly covers.",
+            "Given the channel's established format, this is most likely another street-interview or reaction-style segment rather than a scripted explainer, though the specific claim being revealed cannot be confirmed without a description or transcript.",
+            "No AI tool, model, or product is referenced in the available title or metadata for this video."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "t3LXm7_xlHc",
+          "title": "Black Americans Are WAKING UP!",
+          "published_at": "2026-12-01T00:00:06Z",
+          "url": "https://www.youtube.com/watch?v=t3LXm7_xlHc",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "No video description was provided for this upload, so this summary is based solely on the title, which frames the video as commentary or interview footage about a shift in political views among Black American interviewees or commentators.",
+            "This fits the channel's recurring pattern of political street-interview and reaction content centered on shifting public opinion, though the specific individuals, claims, or footage referenced cannot be confirmed without a fuller description.",
+            "No AI tool, model, or product is mentioned in the available title or metadata."
+          ]
+        },
+        {
+          "video_id": "GzW4IphKCjI",
+          "title": "The Taliban Has NO IDEA The Hell They Just Unleashed!!!",
+          "published_at": "2026-11-30T23:57:19Z",
+          "url": "https://www.youtube.com/watch?v=GzW4IphKCjI",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The description for this video contains only the channel's standard support-links boilerplate (merch, PayPal, Patreon, Discord) with no content-specific detail, so the summary below relies on the title alone.",
+            "The title indicates commentary on recent actions attributed to the Taliban and their anticipated consequences, consistent with this channel's focus on geopolitical and international-affairs commentary delivered in an opinionated, reaction-style tone.",
+            "No AI tool, model, or product is referenced in the title or the available description text."
+          ]
+        },
+        {
+          "video_id": "tyOMlKWLIhY",
+          "title": "Musl!m Woman Thinks the Laws Don't Apply to Them… Watch What Happens Next!",
+          "published_at": "2026-11-30T21:46:05Z",
+          "url": "https://www.youtube.com/watch?v=tyOMlKWLIhY",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The description labels this a \"Tal Oran News Update\" and credits footage to Rebel News Online and a linked YouTube source, indicating the video is reaction/commentary built around existing news footage rather than original reporting.",
+            "The title suggests the segment covers a specific incident involving a legal or law-enforcement confrontation, framed through the host's typical opinionated commentary style on the clip.",
+            "No AI tool, model, or product is referenced in the title or description; the content is political/news commentary."
+          ]
+        },
+        {
+          "video_id": "-xrqkWzvKwQ",
+          "title": "His Warning Went VIRAL.",
+          "published_at": "2026-11-30T19:30:18Z",
+          "url": "https://www.youtube.com/watch?v=-xrqkWzvKwQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "No description was provided for this upload, so this summary reflects only the title, which references a warning from an unnamed individual that reportedly went viral online.",
+            "Based on the channel's regular programming, this is most likely a reaction or commentary segment discussing viral social or political content rather than original footage, though the subject of the warning cannot be confirmed from the available metadata.",
+            "No AI tool, model, or product is mentioned in the title or the (empty) description."
+          ]
+        },
+        {
+          "video_id": "D9oQmEoAqi4",
+          "title": "Ex-Muslim Has A Message For European Islamists That's Going Viral Now!",
+          "published_at": "2026-11-30T18:50:06Z",
+          "url": "https://www.youtube.com/watch?v=D9oQmEoAqi4",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The description contains only the channel's standard support/merch boilerplate, so this summary is based on the title, which describes a message from a self-identified ex-Muslim individual directed at European Islamists.",
+            "This fits the channel's recurring focus on religion- and immigration-related political commentary, typically framed around a specific clip or interview subject whose remarks the host is amplifying.",
+            "No AI tool, model, or product is referenced in the title or available description."
+          ]
+        },
+        {
+          "video_id": "n5npZOsvASQ",
+          "title": "The BBC Didn't Expect This…",
+          "published_at": "2026-11-30T16:50:19Z",
+          "url": "https://www.youtube.com/watch?v=n5npZOsvASQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The description contains only the channel's standard support/merch boilerplate with no content-specific detail, so this summary is based on the title alone.",
+            "The title suggests a reaction to a moment involving the BBC that did not go as the broadcaster anticipated, consistent with this channel's pattern of commentary built around reacting to mainstream media clips.",
+            "No AI tool, model, or product is referenced in the title or available description."
+          ]
+        },
+        {
+          "video_id": "k347oLz-lCQ",
+          "title": "Debate a Zionist! 🇮🇱",
+          "published_at": "2026-11-30T16:17:04Z",
+          "url": "https://www.youtube.com/watch?v=k347oLz-lCQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The description invites viewers to a Discord server to \"debate\" the host, framing this as an interactive or debate-style video on Israel-related politics, alongside the channel's usual support-link boilerplate.",
+            "Consistent with the title and the Israeli flag in it, the video appears to center on a debate or discussion defending a pro-Israel (Zionist) position, likely recorded from a live or interactive debate session.",
+            "No AI tool, model, or product is referenced in the title or description; the content is political debate/commentary."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
