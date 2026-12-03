@@ -1,13 +1,18 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-03",
+  "run_timestamp_utc": "2026-12-03T05:00:16Z",
+  "window_start_utc": "2026-12-02T05:00:16Z",
+  "window_end_utc": "2026-12-03T05:00:16Z",
+  "note": "Channel IDs re-verified via channels.list(id) before querying; all 8 task-prompt-supplied IDs resolved correctly to their expected channel names. New videos found for PaulJLipsky (1) and TheTravelingClatt (9); no new videos for SandeepSwadia, Kanaju, futurepedia_io, natefriedman, NickShirley, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +20,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "oeNGgRFsbxY",
+          "title": "Google Just Released The Ultimate Skill For Neon",
+          "published_at": "2026-12-02T14:00:33Z",
+          "url": "https://www.youtube.com/watch?v=oeNGgRFsbxY",
+          "ai_tech_id": "Gemini",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky walks through Google's newly released \"Gemini Frontend Design\" skill, a ruleset built for the Neon AI website builder that is meant to stop AI-generated sites from looking generic and templated.",
+            "He compares several before-and-after builds side by side — a general website, a landing page, a bakery site, and a habit tracker — to show how applying the skill changes the layout, typography, and overall feel of each output, then walks through the five underlying design rules Google built into the skill.",
+            "The video closes with a step-by-step install of the skill inside Antigravity and a live build of a new site using it, continuing the channel's recurring format of hands-on walkthroughs of new AI coding and design tools as soon as they ship."
           ]
         }
       ]
@@ -31,65 +36,136 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
-      "videos": [
-        {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
-          "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
-          ]
-        }
-      ]
-    },
-    {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
+      "videos": []
+    },
+    {
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
+      "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "whYc3Q5mWxc",
+          "title": "This Wasn't Filmed, They Tried To Convert Me…",
+          "published_at": "2026-12-03T04:48:59Z",
+          "url": "https://www.youtube.com/watch?v=whYc3Q5mWxc",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran shares a clip from his appearance on the OFFBEATPodcastil podcast, recounting a moment during the conversation where the hosts attempted to convert him religiously on camera.",
+            "The short excerpt is framed as a standalone highlight pulled from a longer sit-down interview, with Oran reacting to and recapping the exchange for his own audience rather than presenting new reporting.",
+            "The description links to the full interview on the OFFBEATPodcastil channel; the video carries no AI-related content and fits the channel's recurring format of repackaging clips from Oran's podcast and interview appearances."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "ASewW8qgS7I",
+          "title": "Andrew Shultz HUMILIATED.",
+          "published_at": "2026-12-03T03:00:00Z",
+          "url": "https://www.youtube.com/watch?v=ASewW8qgS7I",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "A short (under two minutes) reaction clip targeting comedian Andrew Schultz, continuing the channel's pattern of quick commentary cuts built around a single provocative headline-style title.",
+            "No description or linked source accompanies the upload, so the specific clip or context Oran is reacting to is not stated in the metadata; the brevity and phrasing suggest a rapid-turnaround reaction to a recent clip or controversy involving Schultz.",
+            "The video contains no AI-related subject matter and follows the channel's typical short-form commentary format rather than a long-form interview or news segment."
+          ]
+        },
+        {
+          "video_id": "EQJmWnKLiC0",
+          "title": "White Liberal's Tour Of Muslim Country Is SHORT-LIVED…",
+          "published_at": "2026-12-03T01:38:04Z",
+          "url": "https://www.youtube.com/watch?v=EQJmWnKLiC0",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Oran reacts to and recaps a viral video credited to @meirakofficial, following a self-described liberal traveler whose visit to a Muslim-majority country reportedly took an unexpected turn.",
+            "Running close to 15 minutes, the video plays through the original footage with Oran's running commentary, a format he uses to editorialize on reaction and travel-adjacent content from other creators.",
+            "The description links to the original source video; the segment is political/cultural commentary with no AI technology discussed."
+          ]
+        },
+        {
+          "video_id": "dpiug4u_l5Y",
+          "title": "They Wanted To Cancel Thanksgiving.",
+          "published_at": "2026-12-03T01:00:33Z",
+          "url": "https://www.youtube.com/watch?v=dpiug4u_l5Y",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A short (under two minutes) commentary clip criticizing calls to cancel or reframe Thanksgiving, consistent with the channel's recurring culture-war commentary format.",
+            "No description accompanies the upload, so the specific incident, article, or clip prompting the video is not stated in the metadata beyond the title itself.",
+            "The video contains no AI-related content."
+          ]
+        },
+        {
+          "video_id": "72WwvEo0ERw",
+          "title": "Insane Palestinian Racism Caught On Camera",
+          "published_at": "2026-12-02T23:01:01Z",
+          "url": "https://www.youtube.com/watch?v=72WwvEo0ERw",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A short (roughly 90-second) clip presenting footage Oran characterizes as showing racist remarks or behavior, framed around the Israeli-Palestinian conflict that is a recurring subject for the channel.",
+            "No description or source link is provided, so the original footage's origin is not identified in the metadata.",
+            "The video contains no AI-related content."
+          ]
+        },
+        {
+          "video_id": "VGJdjvE_DVc",
+          "title": "Eva Vlaar \"I Told You Something BIG Is Coming & Now It's Arrived…\"",
+          "published_at": "2026-12-02T20:55:39Z",
+          "url": "https://www.youtube.com/watch?v=VGJdjvE_DVc",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Oran shares a clip from an interview with Eva Vlaar originally featured on the Rubin Report, in which Vlaar discusses a prediction she says has now come to pass.",
+            "At nearly 15 minutes, the video plays through a substantial portion of the original interview footage with Oran's framing and commentary layered on top.",
+            "The description links to the original Rubin Report interview; the content is political/commentary in nature with no AI technology covered."
+          ]
+        },
+        {
+          "video_id": "m1TQjlz__QY",
+          "title": "HIJABI'S Demand Black Woman To Follow Their Orders, Goes Horribly WRONG!",
+          "published_at": "2026-12-02T18:31:24Z",
+          "url": "https://www.youtube.com/watch?v=m1TQjlz__QY",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "An eight-and-a-half-minute clip depicting a confrontation in which, per the title, a group of hijab-wearing women attempt to direct a Black woman's behavior, which Oran presents as backfiring.",
+            "No description beyond the channel's standard support-link boilerplate is included, so the original source or location of the footage is not identified in the metadata.",
+            "The video contains no AI-related content and follows the channel's established format of reacting to viral confrontation clips."
+          ]
+        },
+        {
+          "video_id": "-ZlMaDxw9YA",
+          "title": "Greta Thunberg Just Went BERSERK After Far Right Win…",
+          "published_at": "2026-12-02T16:29:16Z",
+          "url": "https://www.youtube.com/watch?v=-ZlMaDxw9YA",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Oran reacts to footage of climate activist Greta Thunberg responding to an electoral win by a far-right party, characterizing her reaction as an outburst.",
+            "Running close to 12 minutes, the video combines the source clip with Oran's commentary; the description promotes an unrelated Instagram travel page rather than linking the original footage's source.",
+            "The video contains no AI-related content."
+          ]
+        },
+        {
+          "video_id": "FCX1Ii8_dh4",
+          "title": "U.S. Musl!ms Are Clueless About The War They Just Unleashed!",
+          "published_at": "2026-12-02T05:55:04Z",
+          "url": "https://www.youtube.com/watch?v=FCX1Ii8_dh4",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Framed as a \"Tal News Update,\" this nearly 14-minute segment is Oran's own news-commentary take on reactions among American Muslims to an unspecified ongoing conflict.",
+            "Unlike the channel's typical reaction-clip format, the description indicates this is an original news-update segment rather than a repost of another creator's footage, though no further sourcing is given.",
+            "The video contains no AI-related content."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
