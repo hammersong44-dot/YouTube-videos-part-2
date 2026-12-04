@@ -1,95 +1,184 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-03",
+  "run_timestamp_utc": "2026-12-04T04:59:50Z",
+  "window_start_utc": "2026-12-03T04:59:50Z",
+  "window_end_utc": "2026-12-04T04:59:50Z",
+  "note": "Channel roster updated per task prompt to: SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, natefriedman, NickShirley, LibertyHangout, TheTravelingClatt (channel IDs used exactly as supplied). New videos found for SandeepSwadia (2), NickShirley (2), and TheTravelingClatt (7); no new videos for Kanaju, PaulJLipsky, futurepedia_io, natefriedman, and LibertyHangout in this window. One NickShirley video (EbeDmFEaDwA) mentions an AI tool (OpusClip) only as a sponsor plug, not as subject matter, and is tagged 'Other' rather than 'No AI technology'.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "L5p9HWGp7_k",
+          "title": "Remember this when everything feels like it’s falling apart",
+          "published_at": "2026-12-03T13:36:26Z",
+          "url": "https://www.youtube.com/watch?v=L5p9HWGp7_k",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Sandeep Swadia posts a short, encouragement-focused video built around a single reassuring message for viewers who feel like their circumstances are collapsing around them, consistent with the channel's steady output of brief motivational and mindset clips.",
+            "The description for this upload is minimal — just a subscribe prompt — so the video appears to lean on its title and spoken content rather than linked resources to deliver its point.",
+            "No AI tool, model, or company is referenced anywhere in the title or description, so this video is tagged as covering no AI technology."
+          ]
+        },
+        {
+          "video_id": "pHnTFbcfPTg",
+          "title": "If You’re Serious About 2027, Learn This Goal Setting System",
+          "published_at": "2026-12-03T13:00:28Z",
+          "url": "https://www.youtube.com/watch?v=pHnTFbcfPTg",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video pitches a specific goal-setting framework aimed at viewers planning ahead for 2027, fitting the channel's focus on productivity and personal-development systems rather than one-off tips.",
+            "The description points viewers to Sandeep's free newsletter and to an audio version on Spotify, suggesting the video doubles as a visual companion to a podcast-style episode on the same system.",
+            "Nothing in the title or description ties the goal-setting system to any AI tool or model, so it is tagged as no AI technology."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
-      "videos": [
-        {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
-          "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
-          ]
-        }
-      ]
-    },
-    {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "e7DeKPwlsfU",
+          "title": "Paris Police BOMB Protesters",
+          "published_at": "2026-12-03T22:49:40Z",
+          "url": "https://www.youtube.com/watch?v=e7DeKPwlsfU",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nick Shirley's channel continues its on-the-ground coverage of unrest in Paris with this clip, whose title points to police deploying stun grenades or similar munitions against demonstrators.",
+            "YouTube returned no description text for this upload, so the available context comes entirely from the title and the channel's broader recent focus on documenting the Paris protests firsthand.",
+            "No AI technology, company, or model is mentioned, so this is tagged as no AI technology."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "EbeDmFEaDwA",
+          "title": "Inside the Gen Z Protest Taking Over Europe | Paris",
+          "published_at": "2026-12-03T17:57:20Z",
+          "url": "https://www.youtube.com/watch?v=EbeDmFEaDwA",
+          "ai_technology": "Other (sponsor mention: OpusClip)",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This video is a street-level report on the Gen Z-led protest movement spreading through European cities, with Paris as the featured location, continuing the channel's pattern of embedding with demonstrators to capture their motivations firsthand.",
+            "The description's only substantive content is a sponsorship read for OpusClip, an AI-powered video-clipping service, offered to viewers at a discount through the creator's referral link; the protest content itself is not described as AI-related.",
+            "Because the description names an AI product (OpusClip) even though the video's subject is the protests rather than AI, this is tagged as 'Other' — AI mentioned only as a sponsor plug, not as subject matter."
           ]
         }
       ]
     },
     {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "Pti3WVHD528",
+          "title": "Muslim Couple Move To Portugal, Then COMPLAIN Its Too Haram!!",
+          "published_at": "2026-12-04T03:30:32Z",
+          "url": "https://www.youtube.com/watch?v=Pti3WVHD528",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This upload follows the channel's recurring format of reacting to a Muslim couple's content about relocating to Portugal and subsequently complaining the country isn't conservative or religious enough for their liking.",
+            "The description is standard channel boilerplate listing ways to support the creator (merch, memberships, etc.) rather than specifics about this particular story, so detail beyond the title is limited.",
+            "No AI tool or company is referenced, so this video is tagged as no AI technology."
+          ]
+        },
+        {
+          "video_id": "0M2eVcVFEKY",
+          "title": "This Priests Message Went VIRAL!",
+          "published_at": "2026-12-04T01:15:07Z",
+          "url": "https://www.youtube.com/watch?v=0M2eVcVFEKY",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This upload reacts to a viral clip of a priest delivering a message, continuing the channel's commentary format on religious and culture-war content circulating online.",
+            "No description was provided for this video, so there is no additional context beyond the title about which message or priest is being discussed.",
+            "No AI technology is referenced in the available metadata."
+          ]
+        },
+        {
+          "video_id": "khm1SX87RmE",
+          "title": "She wants Jews to be Dhimmis… and a Jew Fought Back!",
+          "published_at": "2026-12-03T23:15:32Z",
+          "url": "https://www.youtube.com/watch?v=khm1SX87RmE",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video reacts to an online exchange in which a commentator argued Jews should live as \"dhimmis\" (a historical subordinate status under Islamic rule), with a Jewish individual pushing back, fitting the channel's focus on religious and ethnic conflict content.",
+            "No description text was returned for this video, limiting available context to the title itself.",
+            "No AI tool or technology is mentioned, so it is tagged as no AI technology."
+          ]
+        },
+        {
+          "video_id": "IX3Ms4Pj4x0",
+          "title": "Islamists Try To Pray Outside Catholic Church, It DIDN’T Work Out!",
+          "published_at": "2026-12-03T21:04:28Z",
+          "url": "https://www.youtube.com/watch?v=IX3Ms4Pj4x0",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video covers an incident in which a group attempted to hold Islamic prayer outside a Catholic church, which the title frames as having not gone as the participants intended.",
+            "The description is the channel's standard support/merch boilerplate rather than story-specific detail.",
+            "No AI technology appears in the title or description."
+          ]
+        },
+        {
+          "video_id": "X3BpQ7mCXDE",
+          "title": "Muslim Influencer’s Vacation In Japan ENDS BADLY…",
+          "published_at": "2026-12-03T18:48:10Z",
+          "url": "https://www.youtube.com/watch?v=X3BpQ7mCXDE",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The channel reacts to a Muslim influencer's vacation content from Japan that the title indicates took a turn for the worse, continuing its pattern of commentary on other creators' travel and lifestyle posts.",
+            "The description again consists of the channel's recurring support-the-channel boilerplate with no story-specific detail.",
+            "No AI tool or model is referenced, so this is tagged as no AI technology."
+          ]
+        },
+        {
+          "video_id": "bV_gS4HfU6Q",
+          "title": "The MASS M!grant Exodus After ‘Far Right’ Win Has Suddenly Begun",
+          "published_at": "2026-12-03T15:05:40Z",
+          "url": "https://www.youtube.com/watch?v=bV_gS4HfU6Q",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video discusses reports of a wave of migrants reportedly leaving a country following a \"far-right\" electoral win, continuing the channel's focus on migration and election-related political commentary.",
+            "The description credits \"TousiTV\" alongside the usual support-the-channel boilerplate, suggesting the clip may react to or repost content originally from that source.",
+            "No AI technology is mentioned in the available metadata."
+          ]
+        },
+        {
+          "video_id": "6G04vZ9965w",
+          "title": "Israeli Wants Arabs To TAKEOVER…",
+          "published_at": "2026-12-03T12:00:31Z",
+          "url": "https://www.youtube.com/watch?v=6G04vZ9965w",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video reacts to a statement or clip in which an Israeli individual reportedly expresses wanting Arabs to \"take over,\" continuing the channel's steady output of reaction content on Middle East-related political and religious flashpoints.",
+            "The description is the channel's standard support/merch text with no additional detail about the specific statement being reacted to.",
+            "No AI tool or company is referenced, so this is tagged as no AI technology."
+          ]
+        }
+      ]
     }
   ]
 }
