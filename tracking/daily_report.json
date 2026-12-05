@@ -1,13 +1,18 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-05",
+  "run_timestamp_utc": "2026-12-05T04:59:51Z",
+  "window_start_utc": "2026-12-04T04:59:51Z",
+  "window_end_utc": "2026-12-05T04:59:51Z",
+  "note": "Channel IDs used exactly as supplied in the task prompt, no re-verification performed. New videos found for PaulJLipsky (1), NickShirley (1), and TheTravelingClatt (4); no new videos for SandeepSwadia, Kanaju, futurepedia_io, natefriedman, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +20,16 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "GSJzMTa8XbY",
+          "title": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down",
+          "published_at": "2026-12-04T14:00:27Z",
+          "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
+          "ai_technology": "Claude",
+          "ai_tech_notes": "Multi-vendor AI news roundup; Anthropic/Claude gets the most chapter coverage (Anthropic Slows Down, Claude and Encryption, Claude on Apple Watch) versus single chapters for ChatGPT and Grok and a passing Gemini mention, so Claude was selected as the primary technology.",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky opens this sponsored news-roundup (CodeRabbit) by leading with Anthropic slowing down its frontier AI work, devoting the segment right after the intro to what that pullback means for Claude's development pace, before folding in an NSA warning urging an encryption upgrade.",
+            "Claude gets the heaviest coverage of any single assistant in the episode, with dedicated chapters on Claude and encryption and on using Claude via Apple Watch, alongside hands-on looks at the Meta Muse Charm, the redesigned ChatGPT app, and new Grok Bot triggers that let it react automatically to incoming emails, plus a passing mention of the latest Gemini updates.",
+            "True to the channel's recurring news-digest format, the video closes with a rapid-fire round of smaller stories and Paul's single biggest takeaway from the week, positioning Anthropic's slowdown and Claude's expanding footprint as the episode's throughline even as ChatGPT and Grok each get their own segment."
           ]
         }
       ]
@@ -31,65 +37,89 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "jiDIeczMIaE",
+          "title": "Protesters LOSE battle to the Police 🇫🇷",
+          "published_at": "2026-12-04T22:59:20Z",
+          "url": "https://www.youtube.com/watch?v=jiDIeczMIaE",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "This short upload, flagged with a French flag in the title, shows a confrontation between protesters and police in France, with the video's own framing declaring that the protesters came out on the losing end of the clash.",
+            "No written description accompanies the video, so the title and footage itself carry the full context; the content is street-level protest footage rather than commentary, analysis, or any AI-related subject matter.",
+            "Consistent with Nick Shirley's channel, which frequently posts short, reaction-style clips from street encounters and public disputes, this entry fits that recurring format without touching on AI tools or technology."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "-k69TjRDGmo",
+          "title": "HIJABI Demands Canadian To Eat Halal Food, Then THIS Happened!",
+          "published_at": "2026-12-04T19:26:28Z",
+          "url": "https://www.youtube.com/watch?v=-k69TjRDGmo",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "This clip captures a street-level exchange in which a hijab-wearing individual presses a Canadian passerby over eating non-halal food, the kind of unscripted public confrontation this channel builds its titles around.",
+            "The video's description carries none of the specifics of the encounter itself, consisting instead of the creator's standard event link and the channel's recurring merch, membership, and support-platform promotion block (Patreon, Ko-fi, PayPal, Discord and Instagram links).",
+            "No AI tools, products, or companies are referenced anywhere in the title or description; the subject matter is religious and cultural confrontation footage, in line with The Traveling Clatt's usual street-interview format."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "w1Xu0CzTIaE",
+          "title": "Sam Harris NEVER Destroyed Islam Like He Did On Piers Morgan!!",
+          "published_at": "2026-12-04T16:30:15Z",
+          "url": "https://www.youtube.com/watch?v=w1Xu0CzTIaE",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This upload repurposes a clip of commentator Sam Harris discussing Islam on Piers Morgan's show, with the title framing the exchange as Harris's strongest such takedown yet.",
+            "As with the channel's other uploads today, the description gives no further detail on the clip's content and is filled instead with the creator's standard support links and event promotion rather than any summary of what was said.",
+            "The subject is religious and philosophical debate commentary; there is no mention of Claude, ChatGPT, Gemini, Grok, or any other AI technology anywhere in the title or description."
+          ]
+        },
+        {
+          "video_id": "HdgZfS_WNTQ",
+          "title": "Mohammed Hijab Lost In Court…Now He’s Headed To Prison",
+          "published_at": "2026-12-04T14:31:30Z",
+          "url": "https://www.youtube.com/watch?v=HdgZfS_WNTQ",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video reports that debater and online personality Mohammed Hijab lost a court case and is now facing imprisonment, continuing the channel's pattern of covering legal and personal setbacks for figures in the religious-debate space.",
+            "No case details, court name, or charges are given in the description, which again consists only of the creator's event link and recurring support/merch/social promotion block rather than substantive summary text.",
+            "The topic is strictly legal and religious-commentary news; no AI technology of any kind is referenced in the title or description."
+          ]
+        },
+        {
+          "video_id": "PvP8BzBpiEI",
+          "title": "“I’m Building A Museum In Israel”",
+          "published_at": "2026-12-04T05:30:27Z",
+          "url": "https://www.youtube.com/watch?v=PvP8BzBpiEI",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This upload is a clip from a guest's appearance on the OFFBEAT Podcast IL, tagging that podcast's channel and pulling out the guest's statement about building a museum in Israel as the hook for the short-form cut.",
+            "The description links to the full-length interview on a separate channel, indicating this piece functions as a promotional highlight reel rather than original long-form content, consistent with how the channel often excerpts collaborator interviews.",
+            "The subject matter is a personal and cultural project in Israel; no AI products or companies are mentioned in the title, description, or implied by the clip's framing."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
