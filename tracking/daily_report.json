@@ -1,13 +1,31 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-08",
+  "run_timestamp_utc": "2026-12-09T04:59:34Z",
+  "window_start_utc": "2026-12-08T04:59:34Z",
+  "window_end_utc": "2026-12-09T04:59:34Z",
+  "note": "Queried via search.list(channelId, order=date, type=video, publishedAfter=24h-ago) then videos.list for full snippet detail. New videos found for SandeepSwadia (1), PaulJLipsky (2), NickShirley (2), and TheTravelingClatt (5); no new videos for Kanaju, futurepedia_io, natefriedman, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "Xijjip7Y5C8",
+          "title": "The Calm Paradox",
+          "published_at": "2026-12-08T13:00:03Z",
+          "url": "https://www.youtube.com/watch?v=Xijjip7Y5C8",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Sandeep Swadia posted a short piece titled \"The Calm Paradox,\" published December 8, 2026. The video's description simply invites viewers to subscribe to the channel for more content, with no further detail on the subject matter provided.",
+            "Based on the title, the video appears to explore a reflective or philosophical theme around calmness and paradox, consistent with Swadia's typical personal-development and mindset-oriented content on the channel.",
+            "There is no mention of any AI tool, model, or technology anywhere in the title or description, so this video is categorized as No AI technology for today's roundup."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +33,27 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "DJL4sFZQNUg",
+          "title": "Nano Banana 3 Is Here (Fully Tested)",
+          "published_at": "2026-12-08T17:02:34Z",
+          "url": "https://www.youtube.com/watch?v=DJL4sFZQNUg",
+          "ai_tech_id": "Gemini",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky published a hands-on review of Nano Banana 3, Google's newest image-generation model, which he tested over the past week alongside the redesigned image-creation experience inside Gemini.",
+            "The video walks through the new style templates and editing tools, demonstrates Google's AI Studio and API demos, and runs a blind comparison test pitting Nano Banana 3 against its predecessors, Nano Banana Pro and Nano Banana 2.1, to see which produces the strongest results.",
+            "Because the video centers entirely on Google's Gemini-powered Nano Banana image tools, it is tagged as Gemini for this roundup."
+          ]
+        },
+        {
+          "video_id": "NG8OgwHLy9U",
+          "title": "How I Control Grok Bot and Muse From My AI Glasses (Even G2 Smart Display Glasses)",
+          "published_at": "2026-12-08T14:00:26Z",
+          "url": "https://www.youtube.com/watch?v=NG8OgwHLy9U",
+          "ai_tech_id": "Grok (Claude also used in the video to build a companion app)",
+          "summary": [
+            "In this sponsored video, Paul J Lipsky reviews the Even G2 smart glasses and R1 ring, focusing on how the built-in \"Even AI 2.0\" system lets him interact with Grok Bot and Muse directly from the glasses.",
+            "He covers the glasses' design, voice features like Conversate and Prep Notes, a built-in knowledge base, and navigation and translation tools, and also demonstrates building a custom \"Even Hub\" app using Claude to manage messages across his different AI bots.",
+            "Since Grok Bot is the primary AI assistant being controlled and demonstrated throughout the video, with Claude used as a secondary tool for building the companion app, this video is tagged as Grok for today's roundup."
           ]
         }
       ]
@@ -31,65 +61,113 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
-      "videos": [
-        {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
-          "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
-          ]
-        }
-      ]
-    },
-    {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "71akKxtV14E",
+          "title": "The French have lost it",
+          "published_at": "2026-12-08T23:47:00Z",
+          "url": "https://www.youtube.com/watch?v=71akKxtV14E",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nick Shirley posted a short-form video titled \"The French have lost it,\" published without an accompanying description.",
+            "Based on the title and the channel's typical format of street-interview and reaction content, the video appears to focus on a cultural or social moment involving people in France, rather than any technology topic.",
+            "No AI tool, model, or technology is referenced in the available title or description, so this video is categorized as No AI technology."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "OPER1jSuNHA",
+          "title": "French Protester ATTACKS Nick Shirley",
+          "published_at": "2026-12-08T18:52:42Z",
+          "url": "https://www.youtube.com/watch?v=OPER1jSuNHA",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "Nick Shirley shared a video documenting an altercation in which a protester in France confronted and attacked him while he was filming.",
+            "Consistent with his street-interview style, the video appears to capture a real-time confrontation rather than cover any product, tool, or technology topic.",
+            "No AI technology is mentioned in the title or description, so this video is categorized as No AI technology."
           ]
         }
       ]
     },
     {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "xz1O-HyciuQ",
+          "title": "\"Was Sanchez Antisemitic?\" Jewish Zionist Wants To Go After Spanish Leader",
+          "published_at": "2026-12-09T04:24:28Z",
+          "url": "https://www.youtube.com/watch?v=xz1O-HyciuQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran (TheTravelingClatt) posted a commentary video asking whether Spanish Prime Minister Pedro Sanchez's remarks or actions could be characterized as antisemitic, framed around a Jewish Zionist perspective reacting to the Spanish leader.",
+            "The description is largely devoted to the creator's standard support links, including merch, PayPal, Buy Me a Coffee, and Ko-fi, rather than additional context on the video's subject matter.",
+            "No AI tool or technology is referenced anywhere in the title or description, so this video is categorized as No AI technology."
+          ]
+        },
+        {
+          "video_id": "DD66CFt33xE",
+          "title": "Palestine Employees FIRED Minutes After This...",
+          "published_at": "2026-12-09T01:15:14Z",
+          "url": "https://www.youtube.com/watch?v=DD66CFt33xE",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video, credited to another creator and linked to a full original video, covers a workplace incident in which employees were reportedly fired shortly after making pro-Palestine statements or actions.",
+            "The remainder of the description consists of the channel's standard support and merchandise links.",
+            "No AI technology is discussed in the title or description, so this video is categorized as No AI technology."
+          ]
+        },
+        {
+          "video_id": "eYzPrV2BwEQ",
+          "title": "Islamist DEMANDS Woman To Follow Him In Paris, Then THIS Happened",
+          "published_at": "2026-12-08T22:44:34Z",
+          "url": "https://www.youtube.com/watch?v=eYzPrV2BwEQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The video reposts and reacts to footage, linked to a separate full video, showing a confrontation in Paris in which a man described as an Islamist demands that a woman follow him.",
+            "As with other entries from this channel, the description mainly contains support and donation links rather than further subject detail.",
+            "No AI tool or technology is mentioned, so this video is categorized as No AI technology."
+          ]
+        },
+        {
+          "video_id": "_Ydln8T1oQE",
+          "title": "Imam's Message To Australian Muslims Just Went VIRAL…",
+          "published_at": "2026-12-08T20:40:17Z",
+          "url": "https://www.youtube.com/watch?v=_Ydln8T1oQE",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video highlights a message from an imam directed at the Muslim community in Australia that reportedly went viral online.",
+            "The description again consists primarily of the channel's standard support links, with no additional detail on the message's content.",
+            "No AI technology is referenced in the title or description, so this video is categorized as No AI technology."
+          ]
+        },
+        {
+          "video_id": "DarsOl-2bKw",
+          "title": "Muslim Influencer's Visit To Islamic Country Is CUT SHORT",
+          "published_at": "2026-12-08T17:35:09Z",
+          "url": "https://www.youtube.com/watch?v=DarsOl-2bKw",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The video covers a Muslim social media influencer whose visit to an Islamic country was reportedly cut short, with Tal Oran offering reaction and commentary on the situation.",
+            "The description follows the channel's standard pattern of support and donation links rather than further narrative detail.",
+            "No AI tool or technology is mentioned anywhere in the title or description, so this video is categorized as No AI technology."
+          ]
+        }
+      ]
     }
   ]
 }
