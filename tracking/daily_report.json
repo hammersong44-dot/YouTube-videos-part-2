@@ -1,13 +1,43 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-12",
+  "run_timestamp_utc": "2026-12-12T04:59:46Z",
+  "window_start_utc": "2026-12-11T04:59:46Z",
+  "window_end_utc": "2026-12-12T04:59:46Z",
+  "note": "Monitored 8 channels via YouTube Data API v3 (search.list with publishedAfter, order=date, type=video) using the exact channel IDs supplied in the task prompt, then fetched full snippets via videos.list. New videos found for SandeepSwadia (2), PaulJLipsky (1), futurepedia_io (1), NickShirley (1), and TheTravelingClatt (4); no new videos for Kanaju, natefriedman, and LibertyHangout in this window. Email sent to hammersong44@gmail.com with subject 'YouTube Daily Update'.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "W9gypfcIH5o",
+          "title": "How the Top 1% Stay Dangerously Consistent (Even With Zero Motivation)",
+          "published_at": "2026-12-11T13:00:07Z",
+          "url": "https://www.youtube.com/watch?v=W9gypfcIH5o",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video from Sandeep Swadia argues that the top performers don't rely on motivation or willpower to stay consistent, and instead build systems that work even when they don't feel like showing up.",
+            "The core argument, drawn from the video's description, is that procrastination is not a laziness problem but an emotional and cognitive roadblock driven by deeper psychological patterns, which is why generic productivity advice (stricter discipline, more hacks) tends to fail.",
+            "The episode is sponsored by Zapier (promoting its newer automation features) and closes with Sandeep's usual calls to subscribe to his newsletter and follow the show on Spotify."
+          ]
+        },
+        {
+          "video_id": "jgDmcle5BH0",
+          "title": "They Like You More than You Think",
+          "published_at": "2026-12-11T12:00:21Z",
+          "url": "https://www.youtube.com/watch?v=jgDmcle5BH0",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This short video addresses the common fear that other people secretly dislike us or judge us harshly, a feeling many people carry into social situations, workplaces, and new relationships.",
+            "True to its title, the video's message is that most people underestimate how much others actually like them, a well-documented social perception gap often called the 'liking gap,' and Sandeep frames it as a reason to worry less about social approval.",
+            "The video is brief and the description contains no further detail beyond a prompt to subscribe to the channel, so the full reasoning and examples are only covered in the video itself."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +45,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "PxsFI_KjvTk",
+          "title": "Huge AI News: GPT-6.3 Astra Is Here, Nano Banana 3, Gemini Minis and More!",
+          "published_at": "2026-12-11T19:42:40Z",
+          "url": "https://www.youtube.com/watch?v=PxsFI_KjvTk",
+          "ai_tech_id": "Multiple (ChatGPT, Gemini, Claude, Grok)",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky runs through this week's biggest AI news in his regular roundup format, leading with OpenAI's release of GPT-6.3 Astra and Google's launch of Nano Banana 3, an image model he tests head-to-head against GPT Image 2.6.",
+            "The episode also covers a wide spread of other releases and updates across the industry, including new Claude Explore and Claude Duet features from Anthropic, updates to Gemini 'minis', Grok Bot changes, and Muse Ember 1.1, giving viewers a broad snapshot of the week's AI product launches.",
+            "The video is sponsored by Switch AI, a tool that connects AI agents to messaging platforms like Slack or Teams, and Paul encourages viewers to try it and share their setup under the #HowISwitch tag."
           ]
         }
       ]
@@ -33,63 +63,100 @@
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "xOf5t-UPcmQ",
+          "title": "3 Brand New Claude Features - Explore, Profiles, and Apps",
+          "published_at": "2026-12-11T17:20:04Z",
+          "url": "https://www.youtube.com/watch?v=xOf5t-UPcmQ",
+          "ai_tech_id": "Claude",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Futurepedia covers three new features Anthropic has rolled out for Claude: Explore, Profiles, and the ability to turn artifacts into desktop apps.",
+            "Claude Explore is described as a page of custom artifacts that users can try, copy, and modify, which the host frames as a real step toward Claude building something like its own app store. The video walks through how to use Explore and how the new desktop-app option for artifacts works in practice.",
+            "The video also touches on Claude's new user profile feature and includes promotional links to a free Claude Artifacts guide and Futurepedia's own AI planning tool."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "RZrPLL_AL4Q",
+          "title": "Nick Shirley WINS Courage Award",
+          "published_at": "2026-12-11T15:34:25Z",
+          "url": "https://www.youtube.com/watch?v=RZrPLL_AL4Q",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "This video announces that Nick Shirley has received a Courage Award, though the video's description provides no further written detail about the award or the ceremony.",
+            "Based on the title alone, the video appears to document the recognition itself, likely covering the circumstances behind the award and Nick's reaction to receiving it.",
+            "No sponsor, AI tool, or additional context is listed in the video's description, so viewers would need to watch the video directly for the full story."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
+      "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "LiFhZLgbxkE",
+          "title": "Sneako Goes To Syria & Gets The Humiliation Ritual Of His Life…",
+          "published_at": "2026-12-11T21:18:17Z",
+          "url": "https://www.youtube.com/watch?v=LiFhZLgbxkE",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran (TheTravelingClatt) reacts to online commentator Sneako's trip to Syria, which the title frames as resulting in an embarrassing or humbling experience for Sneako.",
+            "As with most of this channel's uploads, the video is reaction/commentary content built around a clip or story that is already circulating online, rather than original reporting from the ground.",
+            "The video's description contains only the channel's standard support links (merch, PayPal, Patreon, Ko-fi, channel membership) and no additional detail about the specific incident."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "fsp4VWj7RDY",
+          "title": "Islamists Are Freaking Out Over Dune Movie Erasing Islam!!",
+          "published_at": "2026-12-11T19:12:13Z",
+          "url": "https://www.youtube.com/watch?v=fsp4VWj7RDY",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This video covers online backlash from some Islamist commentators over perceived removal or downplaying of Islamic references and influences in a recent Dune film.",
+            "Tal Oran frames the segment as a reaction to that online controversy, discussing the complaints being raised and offering his own commentary on the dispute.",
+            "The description again only lists the channel's standard support and membership links, with no further written detail on the specific claims being made."
+          ]
+        },
+        {
+          "video_id": "F3SwOswZ5Qo",
+          "title": "The BBC F’d Up Again…",
+          "published_at": "2026-12-11T17:12:18Z",
+          "url": "https://www.youtube.com/watch?v=F3SwOswZ5Qo",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video is a commentary piece criticizing the BBC for an apparent new misstep, continuing the channel's recurring series of segments calling out mainstream media outlets.",
+            "The title suggests this is a follow-up to prior criticism of the BBC, implying the broadcaster has made another error or controversial decision that Tal Oran is reacting to.",
+            "No further detail on the specific BBC story is given in the description, which contains only the channel's standard support links."
+          ]
+        },
+        {
+          "video_id": "xqQ_qqch2qQ",
+          "title": "Glenn Beck “This Month, We’re About To Witness An Earth-Shattering Event In The UK…”",
+          "published_at": "2026-12-11T15:20:34Z",
+          "url": "https://www.youtube.com/watch?v=xqQ_qqch2qQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video reacts to a clip from Glenn Beck in which he claims a major, 'earth-shattering' event is set to occur in the UK this month, with the original Glenn Beck video linked in the description.",
+            "Tal Oran shares the clip and offers his own commentary and reaction to Beck's prediction, continuing the channel's pattern of reacting to other commentators' content.",
+            "Beyond the linked source clip, the description provides no additional specifics about what event is being referenced, aside from the channel's usual support links."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
