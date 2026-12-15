@@ -1,29 +1,59 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-14",
+  "run_timestamp_utc": "2026-12-15T04:59:42Z",
+  "window_start_utc": "2026-12-14T04:59:42Z",
+  "window_end_utc": "2026-12-15T04:59:42Z",
+  "note": "Channel roster and IDs supplied by the task prompt, used exactly as given. 9 new videos found across 4 of 8 channels (Kanaju, PaulJLipsky, NickShirley, TheTravelingClatt); no new videos for SandeepSwadia, futurepedia_io, natefriedman, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
       "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
+      "videos": [
+        {
+          "video_id": "l9u1BHyMKtc",
+          "title": "BIOSHOCK REMAKE Complete Trailer Breakdown by World's #1 BioShock Fan",
+          "published_at": "2026-12-14T14:00:36Z",
+          "url": "https://www.youtube.com/watch?v=l9u1BHyMKtc",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Kanaju reacts to the newly announced BioShock remake trailer from 2K Games, going frame by frame through the reveal.",
+            "The video catalogs every detail, callback, and easter egg spotted in the trailer, drawing on the creator's self-described status as the internet's foremost BioShock superfan to contextualize each reference against the original game's lore.",
+            "Framed as the most exhaustive breakdown available, the video fits the channel's established niche of deep-dive analysis content for the BioShock fan community, with no AI tools or products discussed."
+          ]
+        }
+      ]
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "ne98MuoA4T4",
+          "title": "Gemini's Free Personal Agent Just Launched (100% Free)",
+          "published_at": "2026-12-14T19:39:32Z",
+          "url": "https://www.youtube.com/watch?v=ne98MuoA4T4",
+          "ai_technology": "Gemini",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky reviews Google's newly launched Gemini Agent, a free always-on assistant accessible through a single continuous conversation thread rather than separate chat sessions.",
+            "He walks through hands-on use of the agent's proactive notifications and multitasking abilities, including live voice interaction, noting where the free tool falls short, and comparing it directly against Meta's competing \"Meta Muse\" assistant.",
+            "The episode also includes a sponsored segment for Abacus AI's Supercomputer offering, continuing the channel's pattern of blending sponsor content with hands-on testing of newly released consumer AI agents."
+          ]
+        },
+        {
+          "video_id": "0dXK3pnz_Yc",
+          "title": "GPT-6.3 Astra Is Incredible At Knowledge Work",
+          "published_at": "2026-12-14T16:33:09Z",
+          "url": "https://www.youtube.com/watch?v=0dXK3pnz_Yc",
+          "ai_technology": "ChatGPT",
+          "summary": [
+            "In this OpenAI-sponsored video, Paul J Lipsky puts OpenAI's newly released GPT-6.3 Astra model through a real-world knowledge-work test, using his ChatGPT Pro plan to gauge how far the model can carry an end-to-end task.",
+            "The test scenario has him using GPT-6.3 Astra to develop campaign concepts, design a product label, build a website, and generate social media content, assessing the model's practical output quality at each step of a marketing-style workflow.",
+            "As a paid partnership video with OpenAI, the review highlights GPT-6.3 Astra's strengths in sustained, multi-step knowledge work, fitting the channel's recurring format of sponsored hands-on model evaluations."
           ]
         }
       ]
@@ -31,65 +61,101 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "eQuppChgn-E",
+          "title": "2nd POV: Nick Shirley Stops President Trump",
+          "published_at": "2026-12-14T18:00:04Z",
+          "url": "https://www.youtube.com/watch?v=eQuppChgn-E",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nick Shirley posts a second point-of-view video depicting an encounter in which he stops President Trump, continuing the street-interview/encounter style format typical of the channel.",
+            "The video carries no written description, and based on its title it appears to be a follow-up or alternate-angle clip of a filmed interaction rather than an explainer or tutorial.",
+            "No AI tools, models, or technology are referenced in the video's title or metadata."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "xIGtokIHuQY",
+          "title": "Woke Woman Goes To Muslim Country…It Backfires IMMEDIATELY!",
+          "published_at": "2026-12-14T23:48:13Z",
+          "url": "https://www.youtube.com/watch?v=xIGtokIHuQY",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran (TheTravelingClatt) reacts to footage, credited to Prison Planet Live, showing a woman's visit to a Muslim-majority country going poorly.",
+            "Consistent with the channel's reaction-commentary format, the video reuses another creator's footage as the basis for Oran's running commentary and criticism of the subject's behavior.",
+            "No AI technology is discussed; the video is political/cultural commentary content with links to the channel's merch and support pages."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "G5PRdIxvtkA",
+          "title": "Gay Activist's Tour Of Gaza Ends ABRUPTLY…",
+          "published_at": "2026-12-14T20:30:13Z",
+          "url": "https://www.youtube.com/watch?v=G5PRdIxvtkA",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "Tal Oran reacts to footage sourced from the channel Based in Malibu, covering a gay activist's visit to Gaza that is cut short.",
+            "The video follows the channel's established reaction format, layering commentary over third-party footage to critique the subject's trip and its outcome.",
+            "No AI tools or technologies are referenced; the content is political/cultural commentary with the channel's standard support-link outro."
+          ]
+        },
+        {
+          "video_id": "zgMHq1w2x8s",
+          "title": "I Can't Believe What Just Happened In Israel…",
+          "published_at": "2026-12-14T18:15:32Z",
+          "url": "https://www.youtube.com/watch?v=zgMHq1w2x8s",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran delivers reaction commentary on a recent development in Israel, without a linked credit for the underlying footage.",
+            "As with the channel's other uploads today, the video is a short-form reaction clip built around a newsworthy or viral moment, with Oran's commentary layered over the sourced clip.",
+            "No AI technology appears in the video title, description, or thematic content."
+          ]
+        },
+        {
+          "video_id": "umzuzWpyyhg",
+          "title": "What The F*ck Just Happened To Tommy Robinson??",
+          "published_at": "2026-12-14T16:05:25Z",
+          "url": "https://www.youtube.com/watch?v=umzuzWpyyhg",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a clip from Apostate Prophet's interview, discussing a recent incident involving UK political activist Tommy Robinson.",
+            "The video links to the full interview source and follows the channel's recurring pattern of commenting on a notable excerpt rather than producing original long-form reporting.",
+            "No AI tools or technologies are discussed in this political commentary upload."
+          ]
+        },
+        {
+          "video_id": "8kVeUg7EYaM",
+          "title": "Queer Influencer's Vacation In Gaza DIDN'T Last Long…",
+          "published_at": "2026-12-14T05:35:15Z",
+          "url": "https://www.youtube.com/watch?v=8kVeUg7EYaM",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to footage of a \"queer influencer's\" vacation to Gaza, another entry in the channel's steady stream of reaction content centered on Middle East-related travel and activism stories.",
+            "The video follows the same reaction-commentary structure as the channel's other uploads, with Oran narrating over footage of the trip and its abrupt end.",
+            "No AI technology is referenced; the video is political/cultural commentary content."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
