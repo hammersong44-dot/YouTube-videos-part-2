@@ -1,29 +1,47 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-15",
+  "run_timestamp_utc": "2026-12-16T04:59:33Z",
+  "window_start_utc": "2026-12-15T04:59:33Z",
+  "window_end_utc": "2026-12-16T04:59:33Z",
+  "note": "Queried YouTube Data API v3 search.list (order=date, publishedAfter=window_start_utc) for all 8 configured channel IDs, then videos.list for full snippet details. 11 new videos found across 4 channels (Kanaju, PaulJLipsky, LibertyHangout, TheTravelingClatt); no new videos for SandeepSwadia, futurepedia_io, natefriedman, and NickShirley in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
       "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
+      "videos": [
+        {
+          "video_id": "92gcSa4y9Hw",
+          "title": "Returning to Rapture with the BIOSHOCK LEGACY EDITION Update",
+          "published_at": "2026-12-16T04:34:11Z",
+          "url": "https://www.youtube.com/watch?v=92gcSa4y9Hw",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Kanaju dives back into Rapture with the new BioShock Legacy Edition update, playing live on PS5 as he hunts for freshly added lore and mysteries hidden in the remastered build.",
+            "Self-described as the \"World's #1 Bioshock Fan,\" he walks through what changed in the update and shares a related piece of BioShock Infinite Vigor Poster fan art, keeping the focus squarely on franchise nostalgia and exploration rather than any tech news.",
+            "There is no AI technology discussed in this video; it is a straightforward gameplay and lore deep-dive for longtime BioShock fans."
+          ]
+        }
+      ]
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "LWGo6K3vrM0",
+          "title": "ChatGPT Skydive Is Truly Insane (How I’m Using It)",
+          "published_at": "2026-12-15T19:58:26Z",
+          "url": "https://www.youtube.com/watch?v=LWGo6K3vrM0",
+          "ai_technology": "ChatGPT",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky tests OpenAI's new \"Skydive\" feature inside the ChatGPT desktop app, which lets ChatGPT control a computer by voice at high speed, and walks through initial setup and settings.",
+            "He demos the feature across a range of real tasks — managing Gmail, moderating YouTube comments, working in GarageBand, controlling an iPhone via Mirroring, and even piloting a drone — showing both its capabilities and where it stumbles.",
+            "The video is sponsored by Hyperagent and closes with a rundown of Skydive's current limitations and cost. The AI technology covered is ChatGPT (OpenAI)."
           ]
         }
       ]
@@ -31,65 +49,137 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
+      "videos": []
+    },
+    {
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "9zfTRUDzA9w",
+          "title": "Pro Choicers Tell Me STOP SMOKING While Pregnant",
+          "published_at": "2026-12-16T00:00:07Z",
+          "url": "https://www.youtube.com/watch?v=9zfTRUDzA9w",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "In this street-interview style video, Liberty Hangout's host engages pro-choice signers of a petition and brings a visibly pregnant interviewee, Kaitlin, into the conversation while she holds a fake cigarette.",
+            "The interviewees react to seeing a pregnant woman with the prop cigarette, telling her to stop smoking because it could harm the baby, an exchange the video frames as highlighting a perceived inconsistency in their views on fetal welfare versus their petition stance.",
+            "There is no AI technology featured in this video; it is political commentary and man-on-the-street interview content."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "videos": []
-    },
-    {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "ofI2V0lzRUA",
+          "title": "Terrorist in SAUDI ARABIA EXPOSED by TAL!",
+          "published_at": "2026-12-16T02:00:38Z",
+          "url": "https://www.youtube.com/watch?v=ofI2V0lzRUA",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran publishes another on-the-ground confrontation clip, this time claiming to expose an alleged terrorist encountered while in Saudi Arabia.",
+            "As with his other street-interview content, the video is built around a direct, provocative confrontation meant to put the subject on the spot in real time, continuing the channel's recurring focus on religion, extremism, and geopolitics in the Middle East.",
+            "No description was provided with this upload and no AI technology is discussed in the video."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "V7gbGmGT05s",
+          "title": "Islamists Harrased The Wrong Texas Family To Eat  Halal Meat!!",
+          "published_at": "2026-12-16T00:10:16Z",
+          "url": "https://www.youtube.com/watch?v=V7gbGmGT05s",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This video covers an alleged confrontation in Texas where, according to the title, a family was harassed over halal meat and the situation escalated against the people doing the harassing.",
+            "The description credits fellow creator @thecyberpunkdingo and includes the channel's standard support links (merch, PayPal, Patreon, Discord), consistent with Tal Oran's ongoing series of real-world religious and cultural flashpoint videos.",
+            "No AI technology is discussed in this video; it is reaction/commentary content on a real-world incident."
+          ]
+        },
+        {
+          "video_id": "7x0lSd5Jpwk",
+          "title": "She EXPOSED Her Own Hatred.",
+          "published_at": "2026-12-16T00:00:39Z",
+          "url": "https://www.youtube.com/watch?v=7x0lSd5Jpwk",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This short-form style upload centers on a clip in which an unnamed woman is said to reveal her own prejudiced views during an exchange with the host.",
+            "No description was provided, so context comes from the title alone, but it fits the channel's established pattern of capturing and publicizing confrontational, unscripted moments with strangers.",
+            "There is no AI technology referenced in this video."
+          ]
+        },
+        {
+          "video_id": "r1OPMeBq55I",
+          "title": "Simon Jordan Just Went VIRAL After Saying This About Islamic Immigration",
+          "published_at": "2026-12-15T21:50:10Z",
+          "url": "https://www.youtube.com/watch?v=r1OPMeBq55I",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video highlights commentator Simon Jordan's remarks on Islamic immigration, which the title claims went viral, likely pulled from a broadcast or podcast appearance and re-shared with commentary.",
+            "The description repeats the channel's standard support-link boilerplate (merch store, PayPal, Patreon, Discord, Instagram), indicating this is a reaction/clip-share video rather than original on-the-ground footage.",
+            "No AI technology is discussed; the subject matter is immigration policy commentary."
+          ]
+        },
+        {
+          "video_id": "P1YX_-MVLUQ",
+          "title": "Where Are All The Women Immigrants?!",
+          "published_at": "2026-12-15T21:00:14Z",
+          "url": "https://www.youtube.com/watch?v=P1YX_-MVLUQ",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video poses a provocative question about the gender makeup of immigrant populations, continuing the channel's focus on immigration as a recurring theme.",
+            "No description was included with the upload, so the exact framing and footage are not detailed beyond the title, but it follows the same confrontational, opinion-driven format as the channel's other recent uploads.",
+            "No AI technology is discussed in this video."
+          ]
+        },
+        {
+          "video_id": "tGrIBH--s-Y",
+          "title": "NO MORE HALAL MEAT ON THE FARMS",
+          "published_at": "2026-12-15T19:37:12Z",
+          "url": "https://www.youtube.com/watch?v=tGrIBH--s-Y",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video addresses halal meat production on farms, a topic the channel has returned to multiple times in this same 24-hour window, suggesting an ongoing story or series thread.",
+            "The description is the channel's standard support-link block, with no additional detail on the specific farm, location, or people involved beyond the title's claim.",
+            "No AI technology is discussed in this video."
+          ]
+        },
+        {
+          "video_id": "FG80RSG2j2E",
+          "title": "Islamists Try To BAN London Christmas Market, Then THIS Happened!",
+          "published_at": "2026-12-15T16:37:37Z",
+          "url": "https://www.youtube.com/watch?v=FG80RSG2j2E",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video follows an alleged attempt by Islamist activists to shut down a Christmas market in London, with the title promising an eventful follow-up to that attempt.",
+            "As with the channel's other uploads today, the description is limited to the standard support-link block rather than specifics, so detail beyond the title comes from the video itself.",
+            "No AI technology is discussed in this video."
+          ]
+        },
+        {
+          "video_id": "3d-TsQ8ukpY",
+          "title": "Afghan Veteran’s Islam WARNING Just Went Viral…",
+          "published_at": "2026-12-15T14:36:07Z",
+          "url": "https://www.youtube.com/watch?v=3d-TsQ8ukpY",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video shares remarks from a self-described Afghan war veteran warning about Islam, framed by the title as having gone viral online.",
+            "It appears to be a reaction/clip-share video similar to others posted today, built around amplifying a viral statement rather than original reporting, with the channel's standard support links in the description.",
+            "No AI technology is discussed in this video."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
