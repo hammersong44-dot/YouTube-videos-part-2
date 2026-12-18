@@ -1,95 +1,172 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-18",
+  "run_timestamp_utc": "2026-12-18T04:59:56Z",
+  "window_start_utc": "2026-12-17T04:59:56Z",
+  "window_end_utc": "2026-12-18T04:59:56Z",
+  "note": "New videos found for Kanaju (1), futurepedia_io (1), and TheTravelingClatt (8); no new videos for SandeepSwadia, PaulJLipsky, natefriedman, NickShirley, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
       "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
+      "videos": [
+        {
+          "video_id": "9VH3_7dzxB8",
+          "title": "Let's BEAT BIOSHOCK Legacy Edition!",
+          "published_at": "2026-12-18T01:33:33Z",
+          "url": "https://www.youtube.com/watch?v=9VH3_7dzxB8",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Kanaju kicks off a fresh playthrough of BioShock Legacy Edition, the newly released remaster/update of the classic Rapture-set shooter, framing the video as a return trip through the underwater city in search of lore details and mysteries the self-described \"World's #1 Bioshock Fan\" hasn't fully picked apart yet.",
+            "The video is a live gameplay session captured on a PS5 console, with Kanaju walking through the Legacy Edition's content in real time rather than offering a scripted review, and the description points viewers toward BioShock Infinite Vigor fan-art posters and channel membership perks rather than any external tools.",
+            "There is no AI technology featured in this upload; it sits squarely in the channel's recurring gaming-playthrough format, with the focus entirely on BioShock's world and mechanics."
+          ]
+        }
+      ]
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "G3bYKnQhsHY",
+          "title": "Okay, GPT-6.3 Astra + Blender is Insane (Full Tutorial)",
+          "published_at": "2026-12-17T16:44:32Z",
+          "url": "https://www.youtube.com/watch?v=G3bYKnQhsHY",
+          "ai_technology": "ChatGPT",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Futurepedia demonstrates building an elaborate 3D \"music machine\" animation, complete with moving parts, an original song, and a polished render, entirely through ChatGPT's Codex using GPT-6.3 Astra, without ever manually opening Blender.",
+            "The tutorial shows how GPT-6.3 Astra can drive Blender behind the scenes, starting from a free prompt library and a guide to setting up ChatGPT, Codex, and Blender together, then builds from a simple train-on-a-record animation up to the full music-machine project, including time-saving tips and both local and cloud rendering.",
+            "The video closes by acknowledging the workflow's current limits, continuing Futurepedia's pattern of hands-on tutorials that show practical creative-production uses for frontier AI models like GPT-6.3 Astra inside ChatGPT rather than just chat."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
+      "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "cssQyyVRXD8",
+          "title": "Woke Nurse Terminated After Refusing To Serve MAGA Patients\u2026",
+          "published_at": "2026-12-18T04:49:02Z",
+          "url": "https://www.youtube.com/watch?v=cssQyyVRXD8",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran spends this roughly 27-minute episode reacting to a story about a nurse reportedly terminated after refusing to treat patients identified as MAGA supporters, walking through the circulating footage and online commentary around the incident.",
+            "As is typical for the channel, the video leans on reaction-style narration over the clip and any available footage, with Oran offering his own take on the incident and the discourse it generated rather than original reporting.",
+            "The description contains only the channel's standard support/membership links, and the video contains no AI technology; it falls under the channel's recurring culture-war commentary format."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "eXaFxjj3gxA",
+          "title": "What Do People REALLY Want?!",
+          "published_at": "2026-12-18T04:00:34Z",
+          "url": "https://www.youtube.com/watch?v=eXaFxjj3gxA",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This is a short, roughly two-minute clip titled \"What Do People REALLY Want?!\", posted with no description beyond the title.",
+            "Given its length and the channel's usual output, it appears to be a short-form reaction or highlight clip rather than a full-length commentary episode, likely drawn from a longer interview or livestream segment.",
+            "No further detail is available in the video's metadata, and it contains no AI technology."
+          ]
+        },
+        {
+          "video_id": "mFVS-fBywTE",
+          "title": "He Just ENDED Her Career.",
+          "published_at": "2026-12-18T02:00:03Z",
+          "url": "https://www.youtube.com/watch?v=mFVS-fBywTE",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A roughly two-minute short titled \"He Just ENDED Her Career,\" again posted without a description.",
+            "Consistent with the channel's short-form uploads, this appears to be a quick highlight or reaction clip rather than a full commentary video; the title implies an exchange or confrontation going badly for someone, though no further detail is provided.",
+            "No AI technology is featured in this upload."
+          ]
+        },
+        {
+          "video_id": "Utn7ugWxCbI",
+          "title": "American Socialist DESTROYED by Tal!",
+          "published_at": "2026-12-18T00:00:19Z",
+          "url": "https://www.youtube.com/watch?v=Utn7ugWxCbI",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A very short clip, just over a minute long, titled \"American Socialist DESTROYED by Tal!\"",
+            "The title and runtime suggest this is a quick highlight from a longer debate or interview in which Oran confronts someone described as a socialist, in the channel's typical confrontational-clip style.",
+            "No description or additional context is provided, and the video contains no AI technology."
+          ]
+        },
+        {
+          "video_id": "JgZ46dn0fuQ",
+          "title": "U.K. Immigrants Have NO IDEA what They Just UNLEASHED!!!",
+          "published_at": "2026-12-17T22:04:17Z",
+          "url": "https://www.youtube.com/watch?v=JgZ46dn0fuQ",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This nearly ten-minute video tags @winston_marshall and links to a full interview, framing Oran's commentary around immigration policy and its effects in the U.K.",
+            "The video appears to be a reaction/commentary segment built around the linked full interview with Winston Marshall, with Oran adding his own analysis of the topic rather than conducting new reporting.",
+            "The description includes the usual channel support links plus the interview link, but no AI technology is discussed; this is a political commentary upload."
+          ]
+        },
+        {
+          "video_id": "NGj9J7rkEGA",
+          "title": "Islamists Are FREAKING OUT Over Viral Trend Started By American Women!",
+          "published_at": "2026-12-17T19:45:12Z",
+          "url": "https://www.youtube.com/watch?v=NGj9J7rkEGA",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A nearly 14-minute commentary video reacting to a described viral trend started by American women and the online reaction to it.",
+            "In line with the channel's style, the video centers on reaction and commentary over clips and social-media reactions rather than original interviews, with the title framing the piece as coverage of online backlash to the trend.",
+            "The description contains only the standard support/membership links, with no AI technology referenced."
+          ]
+        },
+        {
+          "video_id": "zUs6KJRK2WM",
+          "title": "Dan Bongino Just Dropped A BOMB On Tucker Carlson\u2026",
+          "published_at": "2026-12-17T17:16:41Z",
+          "url": "https://www.youtube.com/watch?v=zUs6KJRK2WM",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A 15-minute video built around commentary from Dan Bongino concerning Tucker Carlson, framed by Oran as a significant revelation.",
+            "As with the channel's other long-form uploads, this appears to be reaction and analysis over existing media/interview footage rather than original reporting, with Oran narrating and reacting to the Bongino material.",
+            "No AI technology is involved; the description includes only the channel's standard support links."
+          ]
+        },
+        {
+          "video_id": "_tbeuDkQqKo",
+          "title": "I Can\u2019t Believe What Just Happened To Tommy Robinson!!",
+          "published_at": "2026-12-17T14:27:14Z",
+          "url": "https://www.youtube.com/watch?v=_tbeuDkQqKo",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A roughly 17-minute video reacting to recent events involving Tommy Robinson, with Oran expressing surprise at developments in the story.",
+            "Consistent with the rest of the channel's output this period, it's a commentary/reaction video rather than original reporting, discussing news or footage related to Robinson's situation.",
+            "No AI technology is featured; the description includes only the standard channel support links."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
