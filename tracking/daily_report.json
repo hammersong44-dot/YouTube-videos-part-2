@@ -1,13 +1,31 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-19",
+  "run_timestamp_utc": "2026-12-19T04:59:41Z",
+  "window_start_utc": "2026-12-18T04:59:41Z",
+  "window_end_utc": "2026-12-19T04:59:41Z",
+  "note": "Queried via YouTube Data API v3 search.list (order=date, type=video, publishedAfter=2026-12-18T04:59:41Z) for the 8 channel IDs supplied in the routine prompt, then videos.list for full descriptions. New videos found for SandeepSwadia (1), PaulJLipsky (1), and NickShirley (1); TheTravelingClatt had 4. No new videos for Kanaju, futurepedia_io, natefriedman, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "6gA0H_G65as",
+          "title": "I'm Begging You To Learn These 5 Rules About Money",
+          "published_at": "2026-12-18T13:01:02Z",
+          "url": "https://www.youtube.com/watch?v=6gA0H_G65as",
+          "ai_technology": "Other (Gamma AI)",
+          "summary": [
+            "Sandeep Swadia shares five money and career rules he says most people apply backwards, framing the episode around how flipping conventional wisdom on earning and career growth took him from being a homeless teenager to a CEO, investor, and board member of billion-dollar companies.",
+            "The rules he covers include mastering one skill deeply before multiplying it, proving results through tracked outcomes before asking for more, deliberately getting seen through regular outreach to create serendipity, and building financial runway before taking career risks, each illustrated with details from his own biography.",
+            "The video opens with a sponsored read for Gamma 5, an AI-powered tool that turns notes and AI conversations into presentations, but the ad segment is brief and the rest of the video's content is personal-finance and career advice with no further AI technology discussion."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +33,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "opVvU6Id03I",
+          "title": "AI News: This Was a Really Fun Week (5 Incredible Updates)",
+          "published_at": "2026-12-18T14:00:38Z",
+          "url": "https://www.youtube.com/watch?v=opVvU6Id03I",
+          "ai_technology": "Multiple (ChatGPT, Gemini, Claude, Grok)",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky runs through this week's biggest AI news in his regular roundup format, leading with ChatGPT's new \"SkyDive\" feature and Google's Gemini Live Duplex capability before covering Meta's Muse Video 2 model, a new Gemini Agent, and Immersive Audio Overviews in Gemini's Notebook product.",
+            "Beyond the headline items, the episode packs in quicker updates on Google's Lyria 4 and Flow Music tools, Anthropic's Claude, xAI's Grok Bot, further ChatGPT updates, and additional Meta Muse news, continuing the channel's pattern of stitching every major lab's weekly releases into one timestamped video.",
+            "The video includes a sponsored segment for the AI app-building tool Lovable, with Lipsky framing the whole episode as an unusually dense \"fun week\" for AI news given how many major labs, including OpenAI, Google, Anthropic, xAI, and Meta, shipped updates within days of each other."
           ]
         }
       ]
@@ -31,65 +49,89 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "1-XqAypPQVw",
+          "title": "Inside Canada's Deadly Billion Dollar Addiction Industry",
+          "published_at": "2026-12-18T20:45:49Z",
+          "url": "https://www.youtube.com/watch?v=1-XqAypPQVw",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nick Shirley investigates Canada's harm-reduction and addiction-services industry, centering the episode on Vancouver's East Hastings Street, where he reports on supervised drug-use sites, a government-funded \"drinking lounge,\" and a death that occurred near the area the night before filming.",
+            "The video scrutinizes roughly $797 million in nonprofit funding flowing through the area, highlighting alleged waste and missing funds (including $3 million reported missing from one nonprofit, Atira) while interviewing nonprofit workers, people who use drugs, and local residents affected by open-air drug use and related crime.",
+            "Framed with timestamped chapters moving from an opioid death to a stabbing, the documentary-style report questions whether harm-reduction policy and the nonprofit ecosystem built around it are helping or worsening the crisis; it contains no AI technology content."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "3yvc9PweKfM",
+          "title": "She Got Exactly What She Deserved…",
+          "published_at": "2026-12-18T22:42:32Z",
+          "url": "https://www.youtube.com/watch?v=3yvc9PweKfM",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran reacts to a clip reposted from AnythingGoesChannel and PrisonPlanetLive, built around an original video linked in the description that depicts a woman facing consequences for a prior action, which the host frames as deserved comeuppance.",
+            "As with the channel's typical reaction format, the video layers Oran's running commentary over the embedded source clip rather than presenting original reporting, with most of the description devoted to merch, membership, and donation links rather than context about the clip itself.",
+            "The video contains no AI technology content; it is a commentary/reaction upload in the channel's regular style, crediting the two creators whose footage is being reacted to."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "IatavF-XIi0",
+          "title": "NO MORE ISLAMIC CALL TO PRAYER",
+          "published_at": "2026-12-18T20:42:39Z",
+          "url": "https://www.youtube.com/watch?v=IatavF-XIi0",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "The video addresses the Islamic call to prayer (adhan) as its subject, continuing the channel's focus on religious and cultural commentary taking a critical stance toward Islam, per the title's framing.",
+            "No further context is given in the description itself, which, as with the channel's other uploads from the same day, is devoted almost entirely to merch links, membership prompts, and donation channels rather than specifics about the video's content.",
+            "The upload contains no AI technology discussion; it sits within the channel's recurring pattern of short-form commentary on religious and political flashpoints."
+          ]
+        },
+        {
+          "video_id": "ZWD0DILce-U",
+          "title": "King Charles To Be DE-THRONED After Conversion To Islam…",
+          "published_at": "2026-12-18T18:38:35Z",
+          "url": "https://www.youtube.com/watch?v=ZWD0DILce-U",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a video from creator Emmanuel Ayoola, linked in the description, discussing a claim that King Charles could be \"de-throned\" following a conversion to Islam, continuing the channel's commentary on British royal and religious news.",
+            "As with the channel's other same-day uploads, the description provides no additional substantive detail on the claim itself, instead crediting the source creator and directing viewers to the channel's merch, membership, and support links.",
+            "The video contains no AI technology content, consistent with the channel's non-AI, commentary/reaction focus."
+          ]
+        },
+        {
+          "video_id": "wYeQBDnnQQE",
+          "title": "MASSIVE Retaliation Begins After Milwaukee Mosque Att*ck!!!",
+          "published_at": "2026-12-18T16:22:17Z",
+          "url": "https://www.youtube.com/watch?v=wYeQBDnnQQE",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video covers reported retaliation following an attack on a mosque in Milwaukee, per the title, continuing the channel's coverage of religiously charged news events.",
+            "The description contains no further detail on the underlying incident or the retaliation referenced in the title, consisting instead of the channel's standard merch, membership, and donation links.",
+            "The upload contains no AI technology content, fitting the channel's regular pattern of reactive commentary on breaking religious and political news stories."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
