@@ -1,95 +1,136 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-20",
+  "run_timestamp_utc": "2026-12-20T04:59:45Z",
+  "window_start_utc": "2026-12-19T04:59:45Z",
+  "window_end_utc": "2026-12-20T04:59:45Z",
+  "note": "Channel IDs used exactly as supplied in the task prompt, no re-verification performed. New videos found for natefriedman (2), NickShirley (1), and TheTravelingClatt (4); no new videos for SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, and LibertyHangout in this window. None of the 7 new videos referenced any AI technology (Claude, ChatGPT, Gemini, Grok, or other) based on title and description content.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
-      "videos": [
-        {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
-          "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
-          ]
-        }
-      ]
-    },
-    {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "pEfHaywiMCo",
+          "title": "I Met a Venezuelan at Mamdani\u2019s Rally. He\u2019d Seen This Before.",
+          "published_at": "2026-12-19T17:11:30Z",
+          "url": "https://www.youtube.com/watch?v=pEfHaywiMCo",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nate Friedman recounts an encounter with a Venezuelan attendee at a rally tied to NYC political figure Mamdani, who tells Friedman the scene reminded him of tactics he had witnessed before, implicitly in Venezuela.",
+            "Framed as firsthand testimony rather than a studio commentary, the video uses the attendee's account as a cautionary parallel between authoritarian-style organizing abroad and what he claims to be seeing play out at the rally.",
+            "It was published minutes apart from a second Mamdani-rally video on the same channel, continuing a short series scrutinizing rally organizing; the description itself contains only the channel's standard support-fund, sponsor, and social links with no added sourcing detail."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "ylAPFezMM4E",
+          "title": "I Exposed Mamdani's Paid Protesting Machine",
+          "published_at": "2026-12-19T17:11:18Z",
+          "url": "https://www.youtube.com/watch?v=ylAPFezMM4E",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "Nate Friedman presents an investigative-style video alleging the existence of a paid-protest operation connected to Mamdani-aligned organizing.",
+            "Published essentially simultaneously with the companion \"Venezuelan at Mamdani's Rally\" video, it appears to be the second half of a two-part look at the same rally, extending the claim from one attendee's account into a broader allegation about how the protest activity is organized and funded.",
+            "The description provides no additional detail on the video's sourcing or evidence, consisting only of the channel's recurring sponsor (Kalshi), security-fund, Friedman Files, and social-link boilerplate."
           ]
         }
       ]
     },
     {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
+      "videos": [
+        {
+          "video_id": "ASUomEyLN5U",
+          "title": "Canada Government is scared of Nick Shirley",
+          "published_at": "2026-12-19T18:37:58Z",
+          "url": "https://www.youtube.com/watch?v=ASUomEyLN5U",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The title frames the video around a claim that the Canadian government is reacting with concern to Nick Shirley's reporting or on-the-ground activity.",
+            "No video description was supplied by the channel, so no additional context, sourcing, or specifics about the alleged government reaction are available beyond the title itself.",
+            "The framing is consistent with the channel's established format of confrontational street interviews and on-camera investigations that position the creator in direct conflict with officials or institutions."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "-RgIB3jzu-o",
+          "title": "Pali Girl BOLTS when peace with Israel is brought up!",
+          "published_at": "2026-12-19T20:36:03Z",
+          "url": "https://www.youtube.com/watch?v=-RgIB3jzu-o",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The title describes a street-interview-style clip in which a young Palestinian woman reportedly walks away or disengages once the topic of peace with Israel is raised.",
+            "No video description was supplied, so the clip's context, location, and surrounding conversation are not documented beyond what the title implies.",
+            "It fits the channel's recurring format of confrontational, Israel-Palestine-themed street interviews intended to capture reactions to pointed political questions on camera."
+          ]
+        },
+        {
+          "video_id": "ByMJBvPU4f8",
+          "title": "Jihadist Terrorist CAUGHT on US SOIL! \ud83c\uddfa\ud83c\uddf8",
+          "published_at": "2026-12-19T23:00:18Z",
+          "url": "https://www.youtube.com/watch?v=ByMJBvPU4f8",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video covers a reported arrest or apprehension described in the title as a \"jihadist terrorist\" being caught within the United States.",
+            "No description was provided by the channel, so the specific incident, location, agency involved, and sourcing are not documented beyond the title's framing.",
+            "The upload continues the channel's pattern of reacting to and commenting on security- and terrorism-related news stories as part of its broader political commentary output."
+          ]
+        },
+        {
+          "video_id": "4QD6ruzpl4g",
+          "title": "Dune 3 Is Causing A Huge Muslim Freak-Out ",
+          "published_at": "2026-12-19T23:49:09Z",
+          "url": "https://www.youtube.com/watch?v=4QD6ruzpl4g",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video ties the upcoming \"Dune 3\" film to a reported backlash or controversy, framed in the title as a \"Muslim freak-out,\" suggesting commentary on religious or cultural reaction to the movie.",
+            "The description contains no information about the specific controversy, instead consisting entirely of the channel's standard merch, Patreon, Ko-fi, Discord, Instagram, and Epidemic Sound support links.",
+            "This fits the channel's pattern of blending entertainment and pop-culture news with commentary on religious and cultural reactions to current events."
+          ]
+        },
+        {
+          "video_id": "Xgi27VnSw3I",
+          "title": "Sneako Makes SHOCKING Claims\u2026",
+          "published_at": "2026-12-20T01:00:10Z",
+          "url": "https://www.youtube.com/watch?v=Xgi27VnSw3I",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video is framed as a reaction to online personality Sneako making notable or controversial claims, per the title.",
+            "No description was supplied by the channel, so the substance of the claims being reacted to is not documented beyond the title.",
+            "The upload is consistent with the channel's commentary-reaction format covering controversial online personalities and their statements."
+          ]
+        }
+      ]
     }
   ]
 }
