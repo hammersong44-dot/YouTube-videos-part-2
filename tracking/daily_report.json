@@ -1,95 +1,171 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-24",
+  "run_timestamp_utc": "2026-12-24T04:59:31Z",
+  "window_start_utc": "2026-12-23T04:59:31Z",
+  "window_end_utc": "2026-12-24T04:59:31Z",
+  "note": "Channel list and order per task prompt: Sandeep Swadia, Kanaju, Paul J Lipsky, futurepedia_io, Nat Friedman, Nick Shirley, Liberty Hangout, The Traveling Clatt. New videos found for Nick Shirley (1) and The Traveling Clatt (9); no new videos for Sandeep Swadia, Kanaju, Paul J Lipsky, futurepedia_io, and Nat Friedman in this window. None of the 10 new videos reference any AI technology.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "Sandeep Swadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
       "videos": []
     },
     {
-      "channel_name": "PaulJLipsky",
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
+      "videos": []
+    },
+    {
+      "channel_name": "Paul J Lipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "Nat Friedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "Nick Shirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "EilDgJCAcBo",
+          "title": "🇺🇸Nick Shirley Vs Canada🇨🇦",
+          "published_at": "2026-12-24T02:28:30Z",
+          "url": "https://www.youtube.com/watch?v=EilDgJCAcBo",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "In this video, Nick Shirley continues his signature street-interview format, this time turning his questions toward Canadians and comparing their answers and attitudes against those he typically gets from Americans. The short, punchy title and emoji framing (US vs. Canada) signal a lighthearted but pointed cross-border comparison video.",
+            "Shirley's channel is built around unscripted, candid interviews where he asks ordinary people pointed questions on culture, politics, and current events, then lets their answers speak for themselves. This video appears to follow that same format, using Canada as the backdrop for the conversations.",
+            "No description text was published with the video, so the specific topics covered are not confirmed beyond what the title implies. There is no indication this video discusses AI tools or technology; it falls outside that category entirely."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "Liberty Hangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "The Traveling Clatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "2qBZOB6W2Z8",
+          "title": "Islamist DEMANDS Englishmen Follow His Laws, Then THIS Happened!!",
+          "published_at": "2026-12-24T03:20:01Z",
+          "url": "https://www.youtube.com/watch?v=2qBZOB6W2Z8",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "This video is a reaction/commentary clip from Tal Oran (The Traveling Clatt), responding to footage credited to @AndyTheGabbyCabby in which an Islamist figure in England reportedly insists that English residents follow his religious rules.",
+            "Consistent with the channel's recurring format, Oran reacts in real time to the clip, offering his own commentary and pushback on the demands shown, framing the exchange as another example of the clashes he regularly covers between religious authority claims and Western secular norms.",
+            "The description contains only channel support links (merch, PayPal, Buy Me a Coffee, Ko-fi) and a credit to the original clip's creator; no AI tools or technology are referenced anywhere in the title or description."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "_aDqUKJ8WD8",
+          "title": "Black Man Just WOKE UP To The Free Palestine Scam",
+          "published_at": "2026-12-24T00:02:31Z",
+          "url": "https://www.youtube.com/watch?v=_aDqUKJ8WD8",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This is another reaction-style upload from Tal Oran, built around a clip in which a Black man reportedly reconsiders his prior support for pro-Palestinian activism, which the title frames as him 'waking up' to what Oran calls a 'scam.'",
+            "Oran narrates and reacts to the subject's change of perspective, continuing the channel's ongoing coverage of Israel/Palestine-related discourse and reactions from everyday people who shift their public stance on the topic.",
+            "The video description is almost entirely channel-support boilerplate (merch store, PayPal, Buy Me a Coffee, Ko-fi); it contains no mention of AI tools, chatbots, or related technology."
+          ]
+        },
+        {
+          "video_id": "WFjbOEbP5o4",
+          "title": "Queers For Palestine EXPOSE Themselves.",
+          "published_at": "2026-12-23T23:30:30Z",
+          "url": "https://www.youtube.com/watch?v=WFjbOEbP5o4",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video targets the 'Queers for Palestine' activist movement, with Tal Oran reacting to footage or statements from members of that group and arguing, per the title, that they 'expose themselves' through their own words or actions.",
+            "As with his other uploads, the video likely combines borrowed social-media or interview clips with Oran's own running commentary, a format he uses frequently to critique what he sees as contradictions within pro-Palestinian activist circles.",
+            "No description was published with this video, and nothing in the title suggests any connection to AI technology."
+          ]
+        },
+        {
+          "video_id": "YlOV4ATQ5_8",
+          "title": "Everyone Is Sick Of It…",
+          "published_at": "2026-12-23T21:45:38Z",
+          "url": "https://www.youtube.com/watch?v=YlOV4ATQ5_8",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video reacts to content credited to @NationsUnravel, with Tal Oran's title suggesting growing public fatigue with an unspecified ongoing issue, likely tied to the same geopolitical or cultural themes (Israel/Palestine, religious activism) that dominate his channel.",
+            "The vague, open-ended title is typical of Oran's attention-grabbing style, teasing a reaction to a broader sentiment rather than a single specific incident, and is followed by his usual commentary track over the sourced clip.",
+            "The description is limited to a credit for the original clip's creator and the channel's standard support links; there is no reference to AI technology."
+          ]
+        },
+        {
+          "video_id": "aYvF87pkTxo",
+          "title": "Rosie Made A HUGE Mistake.",
+          "published_at": "2026-12-23T21:00:27Z",
+          "url": "https://www.youtube.com/watch?v=aYvF87pkTxo",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video appears to react to comments or actions attributed to someone named Rosie, with Tal Oran arguing in the title that she made a significant misstep, likely in a public or political statement.",
+            "Given the channel's focus, this is probably another reaction/commentary piece where Oran breaks down the clip in question and explains why he believes it was a mistake, continuing his pattern of short, reaction-driven uploads.",
+            "No description text was published with the video, and there is no indication of any AI-related subject matter."
+          ]
+        },
+        {
+          "video_id": "OJ_Rxmkde4I",
+          "title": "Holy Cr*p…This Just BROKE The Muslim World",
+          "published_at": "2026-12-23T19:37:25Z",
+          "url": "https://www.youtube.com/watch?v=OJ_Rxmkde4I",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video reacts to content credited to @mike.stories, with a link to the full original video, and frames the clip as something with major, sweeping implications ('broke the Muslim world') per the attention-grabbing title.",
+            "Tal Oran again layers his own reaction and commentary over the sourced footage, a format central to his channel's output, typically unpacking why he believes the clip is significant or controversial.",
+            "The description includes the credit and link to the original video plus standard channel-support links; no AI tools or technologies are mentioned."
+          ]
+        },
+        {
+          "video_id": "qtl6DyLaYPQ",
+          "title": "Muslim Neighbors Barked Up The Wrong Christmas Tree…",
+          "published_at": "2026-12-23T17:24:01Z",
+          "url": "https://www.youtube.com/watch?v=qtl6DyLaYPQ",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video is a reaction to a clip originally posted by @meirakofficial, involving a Christmas-themed dispute between neighbors, with Tal Oran's title implying the Muslim neighbors involved misjudged the situation or person they confronted.",
+            "The description explicitly credits and links to the original source video, suggesting Oran is reacting to and commenting on footage he did not originally film, consistent with his typical content style around holiday and religious-tension incidents.",
+            "Beyond the credit link and channel-support information, there is no reference to AI technology in the description or title."
+          ]
+        },
+        {
+          "video_id": "DFfEQDYH090",
+          "title": "U.S. Woman + Muslim Boyfriend In Afghanistan = BIG MISTAKE",
+          "published_at": "2026-12-23T15:09:19Z",
+          "url": "https://www.youtube.com/watch?v=DFfEQDYH090",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video reacts to footage credited to @OfficialSaharTV, with a link to the original video, covering what the title frames as a cautionary story about an American woman's relationship decision involving a partner in Afghanistan.",
+            "Tal Oran provides his typical reaction commentary over the sourced clip, framing the situation as a warning or cultural cautionary tale, consistent with the channel's broader focus on cross-cultural and religious friction stories.",
+            "The description includes the credit/link to the original video and the channel's standard support links; it contains no mention of AI tools or technology."
+          ]
+        },
+        {
+          "video_id": "8j3_PQ-Z8uA",
+          "title": "“Don’t Give Me Pakistani Bullsh*t!” Muslim DISPROVEN By His Own Quran",
+          "published_at": "2026-12-23T05:11:35Z",
+          "url": "https://www.youtube.com/watch?v=8j3_PQ-Z8uA",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video depicts (per the title) a heated exchange in which someone pushes back against what they characterize as misrepresentations tied to Pakistani cultural or religious claims, with the subject allegedly being contradicted by the Quran itself.",
+            "This fits the channel's recurring sub-genre of religious debate clips, where Tal Oran shares and reacts to confrontational exchanges about Islamic theology and cultural practices.",
+            "The description is dominated by the channel's support links (merch, PayPal, Buy Me a Coffee, Ko-fi); no AI technology is discussed."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
