@@ -1,13 +1,31 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-24",
+  "run_timestamp_utc": "2026-12-25T04:59:35Z",
+  "window_start_utc": "2026-12-24T04:59:54Z",
+  "window_end_utc": "2026-12-25T04:59:54Z",
+  "note": "Channel set and order per task prompt: SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, natefriedman, NickShirley, LibertyHangout, TheTravelingClatt. New videos found for SandeepSwadia (1), PaulJLipsky (1), NickShirley (4), and TheTravelingClatt (7); no new videos for Kanaju, futurepedia_io, natefriedman, and LibertyHangout in this window. Daily update email sent to hammersong44@gmail.com.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "d0b2sxvGz88",
+          "title": "I'm Begging You: Fall Behind on AI",
+          "published_at": "2026-12-24T13:00:32Z",
+          "url": "https://www.youtube.com/watch?v=d0b2sxvGz88",
+          "ai_technology": "Other",
+          "summary": [
+            "Sandeep Swadia argues that trying to constantly keep up with every AI advance is the wrong strategy, and that creators and professionals should instead focus on upgrading their own thinking so that smarter AI makes them more capable rather than more anxious.",
+            "He lays out a \"4C Framework\" describing four roles AI can play: a Consultant to be prompted well using his AIMS structure, a Colleague you feed your own context and goals to avoid generic output, a Contractor you can hand full tasks to (with a caution that it sounds confident even when wrong), and a Coach that should sharpen rather than replace independent thinking.",
+            "The video closes with the metaphor of a circus elephant still tied by a rope it failed to break as a baby, warning viewers not to let outdated self-limits cap what AI tools can help them reach, and pointing to his newsletter and Spotify feed for more."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +33,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "w_tgf08Ci8o",
+          "title": "ChatGPT's New Sound Gen Is Here (BIG Upgrades)",
+          "published_at": "2026-12-24T14:00:22Z",
+          "url": "https://www.youtube.com/watch?v=w_tgf08Ci8o",
+          "ai_technology": "ChatGPT",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "In this AI news roundup, Paul J Lipsky leads with OpenAI's new sound-generation capability added to ChatGPT and Codex, walking through OpenAI's own \"sound system card\" documentation on the feature before moving into the rest of the week's releases.",
+            "He also covers Anthropic's newly released Claude Opus 5.6 and Sonnet 5.6, calling Opus 5.6 one of the most impressive yet frustrating models he's tested, alongside Meta's \"Muse Network\" letting AI agents converse with other agents, OpenAI's Voyager program and its GPT-Ada game-development tool, and a new GPT-Live-1.2 release.",
+            "The episode wraps with quicker hits on Google's Gemini Helium, a ChatGPT \"Dot\" smartwatch integration, further Claude updates (including Claude Duet and Claude 3D Builds), xAI's Grok Bot, and Google's Antigravity mobile app, following the channel's usual multi-vendor news-digest format, with a Fieldy sponsorship segment in the middle."
           ]
         }
       ]
@@ -31,65 +49,161 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
-      "videos": [
-        {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
-          "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
-          ]
-        }
-      ]
-    },
-    {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "lQrHDpcIkAE",
+          "title": "They Handed Nick Shirley a Warning About HIMSELF \ud83d\udc80",
+          "published_at": "2026-12-25T04:00:32Z",
+          "url": "https://www.youtube.com/watch?v=lQrHDpcIkAE",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nick Shirley recounts being issued a personal warning during his investigative work for this series, as he and his team continue on-the-ground reporting into addiction and public safety conditions in Canada.",
+            "The clip is drawn from the same ongoing field investigation referenced across this batch of uploads, which the channel is rolling out as short excerpts covering specific encounters from the larger reporting trip.",
+            "As with its companion clips, the video leans on first-person, in-the-moment footage rather than studio narration, with the full investigation available as a separate long-form video linked in the description."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "t1-SK0YdWuM",
+          "title": "Nick Shirley and Drew\u2019s Fentanyl Scare in Canada \ud83d\ude33",
+          "published_at": "2026-12-25T02:00:10Z",
+          "url": "https://www.youtube.com/watch?v=t1-SK0YdWuM",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "Nick Shirley and a companion identified as Drew describe a tense moment involving fentanyl exposure risk encountered while filming in Canada.",
+            "Like the other clips in this release, it is a short excerpt pulled from the channel's broader field investigation into Canada's addiction and fentanyl crisis, rather than a stand-alone, separately reported piece.",
+            "The clip points viewers to the full investigation video for more context on how this incident fits into the larger reporting trip."
+          ]
+        },
+        {
+          "video_id": "B-XOPBl9FNw",
+          "title": "Inside Canada\u2019s $797 MILLION Addiction Crisis",
+          "published_at": "2026-12-25T00:00:03Z",
+          "url": "https://www.youtube.com/watch?v=B-XOPBl9FNw",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This installment focuses on the scale of public spending tied to Canada's addiction crisis, citing a $797 million figure as Nick Shirley's team reports from the ground on how that money is being used.",
+            "It continues the channel's short-clip breakdown of its larger field investigation, this time zeroing in on funding and policy rather than a specific personal encounter.",
+            "As with the related clips, viewers are directed to the full investigation for the complete reporting behind the headline figure."
+          ]
+        },
+        {
+          "video_id": "qQs6AX6X1rs",
+          "title": "Asking a Canadian if Welfare Can Buy Fentanyl",
+          "published_at": "2026-12-24T22:00:28Z",
+          "url": "https://www.youtube.com/watch?v=qQs6AX6X1rs",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Nick Shirley puts a direct question to a resident on camera about whether welfare benefits can effectively be used to obtain fentanyl, part of the channel's street-interview approach to the topic.",
+            "The clip is another short excerpt from the same Canada-based field investigation into addiction and welfare policy referenced throughout this batch of uploads.",
+            "It again links back to the full-length investigation video for the complete context behind the on-camera exchange."
           ]
         }
       ]
     },
     {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "dzPrlCQ0Pms",
+          "title": "Dan Bongino Just Went Nuclear On The Islamic World\u2026",
+          "published_at": "2026-12-25T04:25:05Z",
+          "url": "https://www.youtube.com/watch?v=dzPrlCQ0Pms",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran covers commentary from Dan Bongino that the video frames as a forceful statement directed at the Islamic world, reacting to and discussing the clip for his audience.",
+            "Consistent with the channel's recurring format of reacting to other commentators' remarks on Islam, Israel, and related culture-war topics, the video centers on relaying and responding to Bongino's comments rather than original on-the-ground reporting.",
+            "The description includes the channel's standard support links (merch, PayPal, Buy Me a Coffee, Ko-fi) rather than additional context on the clip's content."
+          ]
+        },
+        {
+          "video_id": "lDUMusctd3Y",
+          "title": "INSIDE Arab Jerusalem On Christmas Eve, What We Saw There Was F*cking AMAZING!",
+          "published_at": "2026-12-25T01:30:39Z",
+          "url": "https://www.youtube.com/watch?v=lDUMusctd3Y",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran documents a visit to the Arab quarter of Jerusalem on Christmas Eve, sharing first-hand impressions and footage from the visit.",
+            "The video fits the channel's travel-vlog style of on-the-ground footage from Israel and the surrounding region, often focused on everyday scenes and interactions.",
+            "As with other uploads, viewers are pointed to the creator's merch and support links in the description."
+          ]
+        },
+        {
+          "video_id": "CrBmA0sRKeY",
+          "title": "JEWS HATE CHRISTMAS! \ud83c\udf84\ud83c\udf81\ud83c\uddee\ud83c\uddf1\ud83c\udf85",
+          "published_at": "2026-12-25T01:19:29Z",
+          "url": "https://www.youtube.com/watch?v=CrBmA0sRKeY",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "In this clip, Tal Oran explores reactions to Christmas within Jewish communities he encounters, using the provocative title as a hook for the topic.",
+            "The description for this upload contains no additional text beyond the title, so the specific framing and tone come primarily from the video itself.",
+            "It continues the channel's pattern of short, culturally themed clips built around holidays and religious identity in Israel."
+          ]
+        },
+        {
+          "video_id": "HTirKbC-yic",
+          "title": "Pro-Islamist Employee Thought She Post This On TikTok\u2026",
+          "published_at": "2026-12-24T21:50:02Z",
+          "url": "https://www.youtube.com/watch?v=HTirKbC-yic",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a clip, credited to another creator, of an employee whose TikTok post is framed in the title as pro-Islamist, discussing the fallout from the post.",
+            "The video credits a separate source clip (linked in the description) and situates it within the channel's recurring coverage of viral social-media controversies tied to Israel- and Islam-related commentary.",
+            "The description again includes the channel's standard merch and donation links."
+          ]
+        },
+        {
+          "video_id": "H0R8aWDRIQw",
+          "title": "The Muslim Community Just TURNED On Sneako\u2026It\u2019s Hilarious ",
+          "published_at": "2026-12-24T19:45:37Z",
+          "url": "https://www.youtube.com/watch?v=H0R8aWDRIQw",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran discusses a reported shift in sentiment from parts of the Muslim community toward online personality Sneako, framing it as a notable reversal.",
+            "The video credits another channel, Sahar TV, for related footage, continuing the channel's practice of reacting to and building on other creators' content in this space.",
+            "Standard channel support links appear in the description alongside the credit to the source video."
+          ]
+        },
+        {
+          "video_id": "VaSQF47q1i4",
+          "title": "This Is Serious And I Must Address This Now\u2026",
+          "published_at": "2026-12-24T17:21:40Z",
+          "url": "https://www.youtube.com/watch?v=VaSQF47q1i4",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran opens with a direct, urgent-toned statement to his audience about a matter he says he needs to address, though the description itself provides no further detail on the topic.",
+            "The title and tone suggest a more personal or channel-related announcement rather than the usual reactive or travel-vlog content seen elsewhere in this batch.",
+            "No additional links or context were included in the video's description."
+          ]
+        },
+        {
+          "video_id": "v1O-fKqqVys",
+          "title": "Steven Crowder Just Dropped A Nuke On Muslim America\u2026",
+          "published_at": "2026-12-24T15:23:08Z",
+          "url": "https://www.youtube.com/watch?v=v1O-fKqqVys",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to comments from commentator Steven Crowder, framing them as a pointed statement aimed at Muslim America.",
+            "As with the Bongino-focused clip earlier in this batch, the video centers on relaying and responding to another commentator's remarks rather than original reporting.",
+            "The description credits Steven Crowder and includes the channel's usual support and merch links."
+          ]
+        }
+      ]
     }
   ]
 }
