@@ -1,95 +1,99 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-27",
+  "run_timestamp_utc": "2026-12-27T04:59:41Z",
+  "window_start_utc": "2026-12-26T04:59:41Z",
+  "window_end_utc": "2026-12-27T04:59:41Z",
+  "note": "Queried via search.list(channelId, order=date, type=video, publishedAfter) for all 8 channels, with full snippet data (title, description, publishedAt) fetched via videos.list for each new video found. New videos found for NickShirley (1) and TheTravelingClatt (3); no new videos for SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, natefriedman, and LibertyHangout in this window. None of the 4 new videos cover any AI technology; all are travel/vlog or street-investigation content unrelated to Claude, ChatGPT, Gemini, or Grok.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "y0OKU6Qeykk",
+          "title": "Inside a Downtown Vancouver Corner Store \ud83c\udde8\ud83c\udde6",
+          "published_at": "2026-12-27T01:10:17Z",
+          "url": "https://www.youtube.com/watch?v=y0OKU6Qeykk",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nick Shirley's latest video takes viewers inside a corner store in downtown Vancouver, continuing his ground-level, interview-driven approach to documenting urban conditions in major North American cities.",
+            "The video's description points to a separately posted \"full investigation,\" suggesting this upload is an excerpt or companion piece focused specifically on the day-to-day realities of operating a small retail business in the area.",
+            "Consistent with his other city-focused uploads, the piece is likely to touch on public safety, retail theft, and the challenges facing small business owners in downtown cores, though the full content beyond the title and setting was not confirmed from the available listing."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "R9az3mzPcFU",
+          "title": "Tiktoker Goes To Pakistan INSTANT REGRET",
+          "published_at": "2026-12-27T01:55:35Z",
+          "url": "https://www.youtube.com/watch?v=R9az3mzPcFU",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "In this travel vlog, creator Tal Oran (The Traveling Clatt) documents a trip to Pakistan, framing the visit around an \"instant regret\" narrative that is a signature style for the channel's international travel content.",
+            "The video continues the channel's pattern of candid, reaction-driven footage as the host navigates an unfamiliar country, with the title suggesting an early moment of culture shock or an unexpected difficulty shortly after arrival.",
+            "The posted description contains only the channel's standard support and merchandise links, so specifics of the encounter are not detailed beyond the title; viewers should expect the creator's usual mix of street scenes, local interactions, and first-person commentary."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "6ojC7FtvV9o",
+          "title": "Lord Have MERCY On The Islamic World Now\u2026",
+          "published_at": "2026-12-26T23:40:31Z",
+          "url": "https://www.youtube.com/watch?v=6ojC7FtvV9o",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This upload from The Traveling Clatt uses a provocative title referencing the \"Islamic world,\" consistent with the channel's attention-grabbing framing for videos filmed in Muslim-majority countries during the creator's current travels.",
+            "Likely filmed during the same trip as the channel's other recent uploads, the video appears to continue a loosely connected travel series, though the posted description offers no additional topic detail beyond the channel's standard donation and merchandise links.",
+            "As with other entries in this run of uploads, the content should be expected to center on the creator's personal reactions and observations while traveling rather than any analytical or news-style treatment of the subject referenced in the title."
+          ]
+        },
+        {
+          "video_id": "HzDf4cAG3AI",
+          "title": "She Quickly REGRETS Going To Turkey\u2026 ",
+          "published_at": "2026-12-26T21:30:04Z",
+          "url": "https://www.youtube.com/watch?v=HzDf4cAG3AI",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "The third new upload from The Traveling Clatt in this period follows a traveler during a trip to Turkey, again framed around a quick \"regret\" moment, matching the channel's recurring narrative hook.",
+            "Based on the title, the video likely centers on an early negative experience or culture-shock moment shortly after arriving in Turkey, presented in the creator's typical first-person, reaction-based vlog format.",
+            "No further topic detail was available in the video's description, which contained only the channel's standard support and merchandise links rather than content-specific information."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
