@@ -1,13 +1,18 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-28",
+  "run_timestamp_utc": "2026-12-29T04:59:40Z",
+  "window_start_utc": "2026-12-28T04:59:40Z",
+  "window_end_utc": "2026-12-29T04:59:40Z",
+  "note": "Queried all 8 channel IDs exactly as supplied in the task prompt via search.list(publishedAfter=24h). New videos found for PaulJLipsky (1), NickShirley (2), and TheTravelingClatt (10); no new videos for SandeepSwadia, Kanaju, futurepedia_io, natefriedman, and LibertyHangout in this window. Heavy Cuba-related news cycle (US strikes on Cuba) drove most of the day's volume, concentrated on TheTravelingClatt and NickShirley; only PaulJLipsky's video covered AI technology (Gemini).",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +20,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "WdiKD6jwyPc",
+          "title": "Gemini is So Different Now: 5 Updates That Change Everything",
+          "published_at": "2026-12-28T14:00:05Z",
+          "url": "https://www.youtube.com/watch?v=WdiKD6jwyPc",
+          "ai_tech_id": "Gemini",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky reviews Google's recent flood of Gemini updates and narrows them down to the five changes he says actually matter, based on more than 100 hours of hands-on testing over the past month.",
+            "He walks through how he uses the new Gemini Agent, which model to pick for different tasks, how the Proactive feature works, and a new image-editing capability that lets users change one part of a photo without touching the rest of the image.",
+            "The video is sponsored by Fish Audio and links back to his earlier video on Google's Antigravity tool for knowledge work, with chapters covering Agent, Proactive, Models, Tasks, Images, Image Editing, and Live."
           ]
         }
       ]
@@ -31,65 +36,173 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
-      "videos": [
-        {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
-          "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
-          ]
-        }
-      ]
-    },
-    {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "h9O3mXn8AVk",
+          "title": "Asking Cubans in Cuba about US intervention",
+          "published_at": "2026-12-28T23:11:04Z",
+          "url": "https://www.youtube.com/watch?v=h9O3mXn8AVk",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nick Shirley interviews Cuban residents on the ground in Cuba, asking for their reactions to the recent US military intervention and strikes.",
+            "The video presents street-level, person-on-the-street opinions from Cubans rather than outside commentary, continuing the channel's focus on ground-level reporting.",
+            "It was posted hours after his companion video on the strikes themselves, forming part of the channel's same-day Cuba coverage."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "rEvyo9KjH7A",
+          "title": "Trump Just Bombed Cuba... This Is The Real Cuba",
+          "published_at": "2026-12-28T19:44:59Z",
+          "url": "https://www.youtube.com/watch?v=rEvyo9KjH7A",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "Nick Shirley revisits footage from a trip he took to Cuba in May 2026, when he documented daily life under communism and spoke with residents about their conditions.",
+            "He recounts being tailed by Cuban state security for the duration of the trip and describes a tense encounter with a Cuban general before he and his team fled the country, calling it one of the riskiest situations he has filmed.",
+            "Released the same day as the US strikes on Cuba, the video contrasts online American reactions with what he says are the real, lived views of Cubans, touching on the humanitarian crisis, empty streets, and fuel shortages."
           ]
         }
       ]
     },
     {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "Vwblqj9vrUs",
+          "title": "Communists Are In Full PANIC Mode Over New  Trend Started By Cuban Woman",
+          "published_at": "2026-12-29T03:20:33Z",
+          "url": "https://www.youtube.com/watch?v=Vwblqj9vrUs",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a viral trend of Cuban and Cuban-American social media posts responding to the recent US strike on Cuba.",
+            "He frames left-leaning commentators as panicking over the trend and walks through several of the viral clips with his own commentary.",
+            "The video continues the channel's rapid-fire series of Cuba-related reaction content posted throughout the day."
+          ]
+        },
+        {
+          "video_id": "hi-gzqJyq_w",
+          "title": "Leftists Are Freaking Out Over Viral Trend Started By Cuban Women!",
+          "published_at": "2026-12-28T23:10:03Z",
+          "url": "https://www.youtube.com/watch?v=hi-gzqJyq_w",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a viral trend of Cuban women speaking publicly about their lives under the Cuban communist regime.",
+            "He argues left-leaning critics are upset over the women's testimonies and reacts to several of the clips circulating online.",
+            "The video is part of the channel's broader coverage of reactions following the US strikes on Cuba."
+          ]
+        },
+        {
+          "video_id": "zbMmm-p4KrM",
+          "title": "Second Wife EXPOSED In Texas!",
+          "published_at": "2026-12-28T23:00:37Z",
+          "url": "https://www.youtube.com/watch?v=zbMmm-p4KrM",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran covers a viral story out of Texas involving a man allegedly exposed for having a secret second wife.",
+            "The video appears to be a reaction/commentary segment built around a local news or social media story, separate from the day's Cuba coverage.",
+            "No video description was provided by the channel for additional detail."
+          ]
+        },
+        {
+          "video_id": "Yqey0ofjNJw",
+          "title": "The UK NEEDS Policy Reform!",
+          "published_at": "2026-12-28T21:00:24Z",
+          "url": "https://www.youtube.com/watch?v=Yqey0ofjNJw",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran argues that the UK needs policy reform, reacting to a current UK news story or political debate.",
+            "The video follows his usual commentary format, critiquing a specific policy or news event out of Britain.",
+            "No video description was provided by the channel for additional detail."
+          ]
+        },
+        {
+          "video_id": "KD8Q_PEwf8g",
+          "title": "A Massive CIVIL WAR Just Erupted In The Islamic World After Christmas!",
+          "published_at": "2026-12-28T20:30:15Z",
+          "url": "https://www.youtube.com/watch?v=KD8Q_PEwf8g",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran discusses reports of a major civil conflict breaking out in the Islamic world in the days following Christmas, citing footage credited to Sahar TV.",
+            "He offers reaction-style commentary on the unfolding conflict and its broader geopolitical implications.",
+            "The video includes the channel's standard support, merch, and Discord links in the description."
+          ]
+        },
+        {
+          "video_id": "9pnO78xMMFg",
+          "title": "Pro Palestine HATES the Cuban People! \ud83c\udde8\ud83c\uddfa",
+          "published_at": "2026-12-28T18:39:21Z",
+          "url": "https://www.youtube.com/watch?v=9pnO78xMMFg",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran argues that pro-Palestinian activists online are hostile toward the Cuban people, tying the Cuba news cycle into broader culture-war commentary.",
+            "The video reacts to specific social media posts or comments from pro-Palestinian accounts regarding Cuba and the recent strikes.",
+            "It is part of the channel's heavy slate of Cuba-focused uploads for the day."
+          ]
+        },
+        {
+          "video_id": "0TRARhbQs_w",
+          "title": "Cuban Woman Has Harsh Message To American Liberals That\u2019s Going Viral Now!",
+          "published_at": "2026-12-28T18:15:08Z",
+          "url": "https://www.youtube.com/watch?v=0TRARhbQs_w",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a viral clip of a Cuban woman delivering a pointed message directed at American liberals.",
+            "He discusses why the clip is resonating online and uses it to critique the American political left.",
+            "The video includes channel membership and support links in its description."
+          ]
+        },
+        {
+          "video_id": "S_gaITn_AGA",
+          "title": "Greta Thunberg F*cked Up Even Worse Cuba\u2026",
+          "published_at": "2026-12-28T14:45:16Z",
+          "url": "https://www.youtube.com/watch?v=S_gaITn_AGA",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran criticizes Greta Thunberg over remarks or actions related to Cuba, framing them as a significant misstep.",
+            "The video ties climate-activism commentary into the day's broader Cuba news cycle with his usual reaction format.",
+            "It includes the channel's standard support and merch links in the description."
+          ]
+        },
+        {
+          "video_id": "w6FtihVh_Gk",
+          "title": "Cuba \ud83c\udde8\ud83c\uddfa X Israel \ud83c\uddee\ud83c\uddf1 MAKE PEACE!",
+          "published_at": "2026-12-28T12:54:11Z",
+          "url": "https://www.youtube.com/watch?v=w6FtihVh_Gk",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran draws a comparison between Cuba and Israel in the context of recent geopolitical news, calling for peace in both situations.",
+            "The commentary ties together the day's Cuba strikes coverage with ongoing Middle East issues.",
+            "No video description was provided by the channel for additional detail."
+          ]
+        },
+        {
+          "video_id": "vJy_zh6QEno",
+          "title": "What The F*ck Just Happened In Cuba\u2026",
+          "published_at": "2026-12-28T08:13:06Z",
+          "url": "https://www.youtube.com/watch?v=vJy_zh6QEno",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran posts an initial reaction video covering breaking news of the US strike and intervention in Cuba.",
+            "He walks through what is known so far and shares his first impressions of the unfolding situation.",
+            "This is the earliest of the channel's many Cuba-related uploads for the day, kicking off its ongoing coverage."
+          ]
+        }
+      ]
     }
   ]
 }
