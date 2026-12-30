@@ -1,95 +1,184 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-30",
+  "run_timestamp_utc": "2026-12-30T04:59:42Z",
+  "window_start_utc": "2026-12-29T04:59:42Z",
+  "window_end_utc": "2026-12-30T04:59:42Z",
+  "note": "All 8 task-supplied channel IDs resolved correctly via channels.list(id) verification. New videos found for natefriedman (1), NickShirley (1), and TheTravelingClatt (9); no new videos for SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, and LibertyHangout in this window. No videos referenced Claude, ChatGPT, Gemini, or Grok; all are tagged No AI technology.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "AnZw9MZf0EA",
+          "title": "This Cuba Protest Was Paid For",
+          "published_at": "2026-12-29T08:16:42Z",
+          "url": "https://www.youtube.com/watch?v=AnZw9MZf0EA",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nate Friedman travels to a protest in New York City tied to Cuba-related unrest, examining who organized it and whether participants were paid to attend.",
+            "The video's chapters move from protesters blocking traffic in NYC to an on-camera encounter with someone described as a leader of the paid protests, before closing with a series of interviews with protest participants.",
+            "The description links to a NYC speaking event, a Kalshi referral link, a \"security fund,\" and Friedman's \"Friedman Files\" page, alongside his X/Twitter handle."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "videos": []
-    },
-    {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "ZZtPrsEp89Q",
+          "title": "I Returned to Minnesota to Expose ALL The Fraudsters",
+          "published_at": "2026-12-29T20:43:25Z",
+          "url": "https://www.youtube.com/watch?v=ZZtPrsEp89Q",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nick Shirley returns to Minnesota for a follow-up investigation into alleged fraud, continuing a recurring anti-fraud series on his channel.",
+            "The description promotes merchandise from his \"Learning Center\" / Anti Fraud Club shop and plugs a $5/month channel membership that includes an upcoming live Q&A stream.",
+            "He asks viewers to like and subscribe and says he will respond to comments, with links to his X, Instagram, and Facebook profiles."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
+      "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "TukUWGwEcW4",
+          "title": "Liberals LOSE IT After Cuban Americans Side With Trump!!",
+          "published_at": "2026-12-30T04:00:21Z",
+          "url": "https://www.youtube.com/watch?v=TukUWGwEcW4",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Tal Oran covers reactions from Cuban and Cuban-American commentators who spoke out and celebrated following a reported US strike on Cuba.",
+            "The video frames these reactions as a call for a free Cuba, pushing back on socialists and leftists the host says are defending the Cuban government.",
+            "The description promotes the channel's merch store and support links (PayPal, Buy Me a Coffee, Ko-fi, Patreon)."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "TtTiktEdcu0",
+          "title": "Cuban Woman Has Brutal Message For Communist Protesters That's Trending Now",
+          "published_at": "2026-12-30T01:24:53Z",
+          "url": "https://www.youtube.com/watch?v=TtTiktEdcu0",
+          "ai_tech_id": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "The video features Cuban women and self-described Cuban patriots speaking out in the aftermath of the reported US strike on Cuba.",
+            "Their message is directed at American leftists, liberals, and socialists, urging them to listen to Cubans who lived under communist rule.",
+            "As with other recent uploads, the description includes the channel's merch and donation links."
+          ]
+        },
+        {
+          "video_id": "Kxlxny-V3SM",
+          "title": "This Is Satisfying To Watch!",
+          "published_at": "2026-12-30T00:30:10Z",
+          "url": "https://www.youtube.com/watch?v=Kxlxny-V3SM",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A short-form clip posted with no written description, titled \"This Is Satisfying To Watch!\"",
+            "Based on its placement alongside the channel's other same-day uploads, it appears to be reaction/commentary content in the same vein as the day's Cuba-related posts, though the video itself carries no text description to confirm specifics.",
+            "No links, credits, or sponsor information were included in the video's metadata."
+          ]
+        },
+        {
+          "video_id": "56ciE9zUhq0",
+          "title": "Cuban Woman's Message To Communists Just Broke The Internet!",
+          "published_at": "2026-12-29T22:40:38Z",
+          "url": "https://www.youtube.com/watch?v=56ciE9zUhq0",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "Another installment in the channel's series on Cuban reaction content, framed around a Cuban woman's viral message to communists.",
+            "The description repeats the channel's standard support-link block (merch store, PayPal, Buy Me a Coffee, Ko-fi, Patreon, membership).",
+            "No additional context, sourcing, or chapters are given in the description beyond the support links."
+          ]
+        },
+        {
+          "video_id": "H1JPR1MsZK4",
+          "title": "Billie Eilish CANNOT Be Serious!",
+          "published_at": "2026-12-29T22:30:02Z",
+          "url": "https://www.youtube.com/watch?v=H1JPR1MsZK4",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A reaction-style video about musician Billie Eilish, titled \"Billie Eilish CANNOT Be Serious!\"",
+            "The video has no description text, so the specific subject of the reaction (a statement, performance, or interview) is not specified in the metadata.",
+            "It was posted the same day as the channel's Cuba-related content, consistent with Tal Oran's typical mix of political and pop-culture reaction clips."
+          ]
+        },
+        {
+          "video_id": "uVKVUh-fJUk",
+          "title": "Communists Meltdown Over New Trend Started By Cuban Patriots!",
+          "published_at": "2026-12-29T20:35:08Z",
+          "url": "https://www.youtube.com/watch?v=uVKVUh-fJUk",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "This video continues the day's Cuba theme, covering what the host describes as a new trend started by Cuban patriots.",
+            "The title frames the reaction from \"communists\" to this trend as a meltdown, continuing the channel's commentary angle on the unfolding Cuba story.",
+            "The description includes the usual merch and donation links (store, PayPal, Buy Me a Coffee, Ko-fi, Patreon, channel membership)."
+          ]
+        },
+        {
+          "video_id": "XRAaoK7Fq5A",
+          "title": "White Woman Convert To Islam Goes HORRIBLY WRONG",
+          "published_at": "2026-12-29T16:21:16Z",
+          "url": "https://www.youtube.com/watch?v=XRAaoK7Fq5A",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A reaction video centered on a clip of a white woman who converted to Islam, which the title says \"goes horribly wrong.\"",
+            "No original-source credit is given in the description beyond the channel's standard support-link block.",
+            "The video continues the channel's pattern of reacting to viral social and religious-conversion content."
+          ]
+        },
+        {
+          "video_id": "NWwxYI0R6E8",
+          "title": "M!grants Try To Islamify Poland BIG MISTAKE",
+          "published_at": "2026-12-29T14:05:04Z",
+          "url": "https://www.youtube.com/watch?v=NWwxYI0R6E8",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A commentary video about migrants in Poland, framed around claims of an attempt to \"Islamify\" the country.",
+            "The description credits a separate source video and tags two other channels, @AnythingGoesChannel and @PrisonPlanetLive, as related accounts.",
+            "It closes with the channel's standard merch and donation links."
+          ]
+        },
+        {
+          "video_id": "fmrBSUAUxsk",
+          "title": "Immigrant Business Owner SENT HOME After Refusing To Serve Americans",
+          "published_at": "2026-12-29T05:30:14Z",
+          "url": "https://www.youtube.com/watch?v=fmrBSUAUxsk",
+          "ai_tech_id": "No AI technology",
+          "summary": [
+            "A reaction video about an immigrant business owner reportedly sent home after refusing to serve American customers.",
+            "The description credits @4chandiaries as the source of the original clip, linking to it directly.",
+            "It ends with the channel's usual support-link block (merch, PayPal, Buy Me a Coffee, Ko-fi, Patreon, membership)."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
