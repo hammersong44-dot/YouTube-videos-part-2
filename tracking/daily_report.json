@@ -1,95 +1,159 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2026-12-31",
+  "run_timestamp_utc": "2026-12-31T04:59:40Z",
+  "window_start_utc": "2026-12-30T04:59:40Z",
+  "window_end_utc": "2026-12-31T04:59:40Z",
+  "note": "All 8 task-supplied channel IDs were verified via channels.list before querying and resolved correctly to their expected channel names (Sandeep Swadia, Kanaju, Paul J Lipsky, Futurepedia, Nate Friedman, Nick Shirley, Liberty Hangout, Tal Oran - TheTravelingClatt). New videos found for natefriedman (1) and TheTravelingClatt (8); no new videos for SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, NickShirley, and LibertyHangout in this window. None of the 9 new videos covered any AI technology; all were classified 'No AI technology'.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
       "channel_name": "PaulJLipsky",
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
-      "videos": [
-        {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
-          "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
-          ]
-        }
-      ]
+      "videos": []
     },
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "Oh_rKyAmnGQ",
+          "title": "I Asked Cuban Americans Who They're Voting For Next",
+          "published_at": "2026-12-30T23:05:36Z",
+          "url": "https://www.youtube.com/watch?v=Oh_rKyAmnGQ",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nate Friedman heads out with a camera to put the question of 2026's next election cycle directly to Cuban American voters, continuing his channel's man-on-the-street format of asking everyday people for their unfiltered take on a hot-button political question rather than relying on pundits or polling data.",
+            "The video gathers a range of responses from within the Cuban American community, a bloc whose voting behavior is frequently discussed in national political coverage because of its historically distinct relationship to both major U.S. parties, with the segment likely surfacing a mix of party loyalty, policy concerns and generational differences among those interviewed.",
+            "As with Friedman's other street-interview content, the video is bookended by sponsor mentions (a prediction-market plug and a link to his own \"Friedman Files\" content), and it does not touch on any AI tools or AI companies, staying instead within the channel's core lane of grassroots political vox-pop interviews."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "qp-AONL3EIQ",
+          "title": "\u201cQatar Isn\u2019t A Sellout\u201d Arab Wasn\u2019t Ready For My Response",
+          "published_at": "2026-12-31T04:55:39Z",
+          "url": "https://www.youtube.com/watch?v=qp-AONL3EIQ",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran approaches an Arab interviewee to challenge a defense of Qatar's foreign policy, with the title framing the exchange as a pointed pushback the subject was not prepared to field.",
+            "Consistent with the channel's confrontational street-debate format, the clip centers on a single back-and-forth exchange about Qatar's regional role and allegiances, with Oran pressing his interviewee on the characterization of the Gulf state and challenging the response on camera.",
+            "The video carries the channel's standard support links (merch, PayPal, Patreon, membership) and contains no AI-related content, fitting squarely into TheTravelingClatt's recurring series of unscripted political and geopolitical street confrontations."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "QT4ROX7Qxnw",
+          "title": "Feminist Forces BF To Couples Therapy HUGE MISTAKE",
+          "published_at": "2026-12-31T03:47:00Z",
+          "url": "https://www.youtube.com/watch?v=QT4ROX7Qxnw",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "This clip, tagged with another creator's handle in the description, covers a dispute in which a girlfriend pressures her boyfriend into attending couples therapy, framed by the title as a decision that backfires.",
+            "The video leans into the channel's relationship-drama content, presenting the therapy push as the inciting incident and following the fallout from the boyfriend's perspective, in line with Oran's pattern of posting reaction-style relationship and culture-war clips alongside his political interviews.",
+            "No AI tools, products or companies are referenced; the description contains only the usual creator support links and a collaborator tag."
+          ]
+        },
+        {
+          "video_id": "TPNLh9WAftc",
+          "title": "She Didn\u2019t Think The Taliban Would Notice Her\u2026",
+          "published_at": "2026-12-31T01:15:36Z",
+          "url": "https://www.youtube.com/watch?v=TPNLh9WAftc",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video follows a woman whose actions, per the title, drew unwanted attention from the Taliban, suggesting a segment built around commentary or footage concerning risk faced by women under Taliban rule.",
+            "True to the channel's style of dramatic, attention-grabbing headlines paired with real-world political and social footage, the video appears to use this incident as a jumping-off point for broader commentary on women's safety and visibility in Taliban-controlled contexts.",
+            "The description contains no mention of AI technology, consisting only of the channel's standard merchandise and membership support links."
+          ]
+        },
+        {
+          "video_id": "Pn1of2LePys",
+          "title": "Cuba Womsn Has A Harsh Message For Pro-Regime Protesters!",
+          "published_at": "2026-12-30T23:20:14Z",
+          "url": "https://www.youtube.com/watch?v=Pn1of2LePys",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A woman identified as Cuban delivers a direct message to supporters of Cuba's ruling regime, with the video built around her response to pro-regime protesters.",
+            "The segment fits the channel's pattern of amplifying street-level political voices, here giving airtime to a critic of the Cuban government pushing back against demonstrators who support it, likely filmed during a protest or public demonstration.",
+            "There is no AI technology discussed in the video or its description, which otherwise just lists Oran's usual support and membership links."
+          ]
+        },
+        {
+          "video_id": "eOznarR3uNY",
+          "title": "Hasan Just F*cked Up Even Worse\u2026",
+          "published_at": "2026-12-30T21:20:02Z",
+          "url": "https://www.youtube.com/watch?v=eOznarR3uNY",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The title references political commentator and streamer Hasan Piker, framing the video as commentary on a recent misstep or controversial statement attributed to him.",
+            "Consistent with the channel's commentary-and-reaction content, the video likely walks through the specific comment or incident involving Hasan, offering Oran's counter-argument or critique in the confrontational style that defines much of his catalog.",
+            "No AI products or companies are mentioned; the description is limited to the channel's recurring support-link boilerplate."
+          ]
+        },
+        {
+          "video_id": "2012yeHVCfs",
+          "title": "It\u2019s 1000% Over\u2026",
+          "published_at": "2026-12-30T19:14:30Z",
+          "url": "https://www.youtube.com/watch?v=2012yeHVCfs",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "With a deliberately vague, dramatic title, the video appears to deliver commentary on a specific political or cultural situation the channel considers decisively resolved or concluded.",
+            "Without additional context in the description, the content likely follows Oran's typical reaction-video structure: a bold claim in the title followed by supporting footage or argument explaining why the matter in question is, in his view, now settled.",
+            "The video contains no references to AI technology, with its description consisting solely of the channel's standard creator-support links."
+          ]
+        },
+        {
+          "video_id": "punDNlhl2cg",
+          "title": "History Made As Parliament Finally REJECTS Halal Slaughter!",
+          "published_at": "2026-12-30T11:00:16Z",
+          "url": "https://www.youtube.com/watch?v=punDNlhl2cg",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video covers a parliamentary vote described in the title as rejecting halal slaughter practices, framed as a historic legislative development.",
+            "This fits the channel's recurring interest in European and Western legislative and cultural debates around religious slaughter practices, likely presenting the vote as a win for animal-welfare-driven opponents of the practice and situating it within broader culture-war discourse the channel frequently covers.",
+            "No AI technology is discussed; the description includes only the channel's usual merchandise and support links."
+          ]
+        },
+        {
+          "video_id": "2G_hsScTdJY",
+          "title": "Pakistani Crashes Out Over Tel-Aviv Protests",
+          "published_at": "2026-12-30T06:00:31Z",
+          "url": "https://www.youtube.com/watch?v=2G_hsScTdJY",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "The video focuses on a heated reaction from a man identified as Pakistani in response to protests taking place in Tel Aviv, suggesting footage of a public argument or confrontation over the demonstrations.",
+            "In keeping with the channel's man-on-the-street confrontation format, the clip likely captures Oran engaging the subject directly about his views on the Tel Aviv protests, with the dramatic framing of the title ('crashes out') signaling an emotionally charged on-camera exchange.",
+            "The description contains no AI-related content, limited to the channel's standard support and membership links."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
