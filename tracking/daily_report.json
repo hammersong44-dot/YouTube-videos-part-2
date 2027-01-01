@@ -1,13 +1,32 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2027-01-01",
+  "run_timestamp_utc": "2027-01-01T04:59:38Z",
+  "window_start_utc": "2026-12-31T04:59:38Z",
+  "window_end_utc": "2027-01-01T04:59:38Z",
+  "note": "Monitored 8 channels per task-prompt-supplied channel IDs (used exactly as written, not re-verified against handles): SandeepSwadia, Kanaju, PaulJLipsky, futurepedia_io, natefriedman, NickShirley, LibertyHangout, TheTravelingClatt. New videos found for SandeepSwadia (1), PaulJLipsky (1), natefriedman (1), NickShirley (2), and TheTravelingClatt (10); no new videos for Kanaju, futurepedia_io, and LibertyHangout in this window. Email report sent to hammersong44@gmail.com.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": [
+        {
+          "video_id": "N8h8PQRvL04",
+          "title": "The Only 8 Things You Need To Change in 2027",
+          "published_at": "2026-12-31T13:00:35Z",
+          "published_central": "Dec 31, 2026 7:00 AM CST",
+          "url": "https://www.youtube.com/watch?v=N8h8PQRvL04",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Sandeep Swadia opens the new year with a personal-development episode framed around eight \"unfair advantage\" lessons for 2027, drawing on his own path from sleeping on train station benches to attending MIT and running a company.",
+            "The episode moves through concepts like \"The Two Scoreboards\" (visible success versus actual well-being), \"The Fluency Illusion\" (mistaking recognition for real learning), the \"3A Pyramid Principle\" for communicating decisions, and research-backed points on wealth, job performance, forgiveness, identity-driven decision-making, and long-term relationship satisfaction.",
+            "The video closes on a reflective, values-driven note about mortality and gratitude rather than any technology topic, fitting the channel's recurring new-year self-improvement format; no AI tool or technology is discussed."
+          ]
+        }
+      ]
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +34,16 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "sfARsUjvJ1Y",
+          "title": "I'm Begging You to Start Using Meta Muse",
+          "published_at": "2026-12-31T14:00:15Z",
+          "published_central": "Dec 31, 2026 8:00 AM CST",
+          "url": "https://www.youtube.com/watch?v=sfARsUjvJ1Y",
+          "ai_technology": "other",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky makes the case for Meta Muse as the AI agent he recommends to most everyday users, explicitly noting it doesn't have the most powerful models or best features but wins on practicality.",
+            "He walks through five things Muse does well — being free and widely available, connecting to a user's apps, working reliably out of the box, setting up automated routines, and handling images and video — while directly comparing its approach to Google's Gemini Agent, Anthropic's Claude Duet, xAI's Grok Bot, and OpenAI's ChatGPT Dots.",
+            "The video also covers where Muse falls short before closing with final thoughts, continuing Lipsky's channel format of hands-on AI agent comparisons aimed at helping viewers pick the right assistant for their needs rather than chasing the most technically capable model."
           ]
         }
       ]
@@ -31,65 +51,199 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "m0OnUd4xUQM",
+          "title": "I Expose Paid Cuba Protestors",
+          "published_at": "2026-12-31T16:17:46Z",
+          "published_central": "Dec 31, 2026 10:17 AM CST",
+          "url": "https://www.youtube.com/watch?v=m0OnUd4xUQM",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nate Friedman publishes an investigative/opinion piece alleging that certain protestors in Cuba are being paid, framed as an exposé in the style of his recurring \"Friedman Files\" investigative series.",
+            "The description points viewers to his security fund and \"Friedman Files\" page rather than summarizing specific claims or evidence in writing, so the substance of the allegations is presented within the video itself rather than the text description.",
+            "No AI tool or technology is referenced anywhere in the title or description; the video continues the channel's investigative/political commentary format rather than any tech coverage."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "videos": []
-    },
-    {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "3bf7_1-_IXE",
+          "title": "I Tried to Enroll Little Joey at a Minnesota Daycare",
+          "published_at": "2026-12-31T19:00:20Z",
+          "published_central": "Dec 31, 2026 1:00 PM CST",
+          "url": "https://www.youtube.com/watch?v=3bf7_1-_IXE",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Nick Shirley continues an undercover-style investigative segment, this time attempting to enroll a child (\"Little Joey\") at a Minnesota daycare as part of his recurring on-the-ground reporting format.",
+            "As with his other street-investigation videos, the description contains no written summary of findings, directing viewers instead to channel membership, social links, and donation options, with the substantive content delivered inside the video itself.",
+            "No AI technology is discussed; the video is part of Shirley's ongoing series of consumer/social investigative reports rather than tech-focused content."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "E06Y4Gxpksk",
+          "title": "He Showed Me a Gun Outside a Minnesota Daycare",
+          "published_at": "2026-12-31T14:00:23Z",
+          "published_central": "Dec 31, 2026 8:00 AM CST",
+          "url": "https://www.youtube.com/watch?v=E06Y4Gxpksk",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "A companion piece to the Minnesota daycare segment, this video documents an encounter in which Shirley reports someone showing him a gun outside the same daycare location.",
+            "The description again omits narrative detail, following the channel's standard boilerplate of membership and social-link promotion rather than a written recap of the incident.",
+            "No AI tool or technology is referenced; like the companion video, this is investigative/commentary content unrelated to AI."
           ]
         }
       ]
     },
     {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
+    },
+    {
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
+      "videos": [
+        {
+          "video_id": "SQak4NbKFMo",
+          "title": "I was ready to quit YouTube forever",
+          "published_at": "2027-01-01T04:45:04Z",
+          "published_central": "Dec 31, 2026 10:45 PM CST",
+          "url": "https://www.youtube.com/watch?v=SQak4NbKFMo",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran opens with a personal, reflective video about nearly quitting YouTube, teased alongside a plug for The Nissim Black Show and a link to a full interview.",
+            "The description points to that separate full-length interview as companion context, suggesting this upload excerpts or reacts to the conversation rather than standing fully alone.",
+            "Beyond the interview tie-in and the channel's recurring merch/support links, no further detail is given in the description; the video fits an occasional behind-the-scenes/personal-update format rather than the channel's usual reaction content, and no AI technology is involved."
+          ]
+        },
+        {
+          "video_id": "jfz9tLPP1Wk",
+          "title": "Commies Are Going BERSERK Over Cuban Patriots New Trend!",
+          "published_at": "2027-01-01T02:50:38Z",
+          "published_central": "Dec 31, 2026 8:50 PM CST",
+          "url": "https://www.youtube.com/watch?v=jfz9tLPP1Wk",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran covers a reported online backlash from self-described \"commies\" reacting to a new trend among Cuban patriots, continuing the channel's pattern of reacting to viral political and social-media moments.",
+            "The description contains no further narrative detail beyond the standard support-link and social-media boilerplate the channel appends to most uploads.",
+            "The video appears to be straightforward commentary/reaction content with no AI technology angle."
+          ]
+        },
+        {
+          "video_id": "rL4J99WAtsI",
+          "title": "The UK Finally Snapped..",
+          "published_at": "2027-01-01T00:45:35Z",
+          "published_central": "Dec 31, 2026 6:45 PM CST",
+          "url": "https://www.youtube.com/watch?v=rL4J99WAtsI",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video features content credited to creator @FastJetPerformance, linked in the description as the source video being reacted to or excerpted.",
+            "Framed around the claim that \"The UK Finally Snapped,\" the video appears to react to a UK-related social or political incident captured in that linked source video.",
+            "No AI technology is mentioned; the description is otherwise limited to channel support links and the credit to the featured creator."
+          ]
+        },
+        {
+          "video_id": "hZI6t4H_pqA",
+          "title": "Pakistani Culture Is EXPOSED!",
+          "published_at": "2026-12-31T23:00:15Z",
+          "published_central": "Dec 31, 2026 5:00 PM CST",
+          "url": "https://www.youtube.com/watch?v=hZI6t4H_pqA",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This is a short-description upload titled around an \"exposé\" of aspects of Pakistani culture, in keeping with the channel's culture-commentary format.",
+            "No description text accompanies the video beyond the title, so the specific content and framing are conveyed entirely within the video itself.",
+            "No AI tool or technology is referenced."
+          ]
+        },
+        {
+          "video_id": "8mGIkatoVT0",
+          "title": "Texas Imam NEVER Expected Anyone To Translate His Arabic…Huge Scr*wup!",
+          "published_at": "2026-12-31T22:45:31Z",
+          "published_central": "Dec 31, 2026 4:45 PM CST",
+          "url": "https://www.youtube.com/watch?v=8mGIkatoVT0",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a clip (credited to @MrSachback, labeled \"Mansur's Video\") involving a Texas imam, built around the premise that the imam's Arabic-language remarks were unexpectedly translated.",
+            "The description credits the linked source video as \"Mansur's Video\" and otherwise repeats the channel's standard support and social boilerplate.",
+            "No AI technology is involved; this is reaction/commentary content built on a third-party clip."
+          ]
+        },
+        {
+          "video_id": "afTowhDjg8Y",
+          "title": "There's No Money In Activism?!",
+          "published_at": "2026-12-31T21:00:26Z",
+          "published_central": "Dec 31, 2026 3:00 PM CST",
+          "url": "https://www.youtube.com/watch?v=afTowhDjg8Y",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "A commentary-style upload questioning or reacting to claims that there's no money in activism, continuing the channel's pattern of short opinion pieces on social and political topics.",
+            "The description has no additional written content beyond the channel's standard support links.",
+            "No AI technology is referenced in this video."
+          ]
+        },
+        {
+          "video_id": "MD3D5Rxq_XI",
+          "title": "Asmongold Just BROKE The Free Palestine Movement",
+          "published_at": "2026-12-31T19:43:39Z",
+          "published_central": "Dec 31, 2026 1:43 PM CST",
+          "url": "https://www.youtube.com/watch?v=MD3D5Rxq_XI",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to streamer Asmongold's commentary, framed as Asmongold having \"broken\" the Free Palestine movement with his remarks.",
+            "As with other reaction uploads on this channel, the description offers no further summary beyond the standard support/merch and social boilerplate.",
+            "No AI technology is discussed; the video is reaction content centered on another creator's commentary."
+          ]
+        },
+        {
+          "video_id": "n7KsEBn3P-Q",
+          "title": "NO MORE M!GRANTS IN GERMAN POOLS",
+          "published_at": "2026-12-31T16:10:04Z",
+          "published_central": "Dec 31, 2026 10:10 AM CST",
+          "url": "https://www.youtube.com/watch?v=n7KsEBn3P-Q",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This video reacts to a credited clip from @AnythingGoesChannel concerning migrants and access to German public pools, a recurring European-immigration commentary topic for the channel.",
+            "The description credits the linked \"Credit Video\" as the source material being reacted to, alongside the usual support-link boilerplate.",
+            "No AI tool or technology is referenced in the description."
+          ]
+        },
+        {
+          "video_id": "P5cCWCqjuYw",
+          "title": "HIJABI Heckles Microsoft CEO, Then Gets Terminated",
+          "published_at": "2026-12-31T13:55:06Z",
+          "published_central": "Dec 31, 2026 7:55 AM CST",
+          "url": "https://www.youtube.com/watch?v=P5cCWCqjuYw",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to a clip, credited to @4chandiaries, depicting a hijab-wearing individual heckling Microsoft's CEO and reportedly being terminated as a result.",
+            "While Microsoft is referenced as the company involved, neither the title nor the description describes any specific AI product, feature, or announcement — the focus is the heckling incident and its aftermath, not an AI topic.",
+            "The description otherwise repeats the channel's standard support and social-media links, with no further detail on the incident's content."
+          ]
+        },
+        {
+          "video_id": "aVmXQixzwe4",
+          "title": "When A Muslim Actually Reads The Pro-Israel Verse In Quran…",
+          "published_at": "2026-12-31T06:55:01Z",
+          "published_central": "Dec 31, 2026 12:55 AM CST",
+          "url": "https://www.youtube.com/watch?v=aVmXQixzwe4",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "This is the earliest video in the current reporting window, a commentary piece centered on a Quranic verse framed by the title as \"pro-Israel,\" continuing the channel's religious/political commentary format.",
+            "No specific narrative detail is given beyond the title, with the description limited to the channel's standard support and social links.",
+            "No AI technology is mentioned in this video."
+          ]
+        }
+      ]
     }
   ]
 }
