@@ -1,13 +1,18 @@
 {
-  "report_date": "2026-10-24",
-  "run_timestamp_utc": "2026-10-24T05:00:26Z",
-  "window_start_utc": "2026-10-23T05:00:26Z",
-  "window_end_utc": "2026-10-24T05:00:26Z",
-  "note": "Channel IDs re-verified via channels.list(id) before querying; task-prompt-supplied IDs for PaulJLipsky, futurepedia_io, nateherk, simonscrapes, sabrina_ramonov, and JeffSu again did not resolve to those handles, so the corrected IDs (matching prior verified reports) were used; theAIsearch's supplied ID resolved correctly. New videos found for PaulJLipsky (1), futurepedia_io (1), and sabrina_ramonov (2); no new videos for theAIsearch, nateherk, simonscrapes, and JeffSu in this window.",
+  "report_date": "2027-01-01",
+  "run_timestamp_utc": "2027-01-02T04:59:42Z",
+  "window_start_utc": "2027-01-01T04:59:42Z",
+  "window_end_utc": "2027-01-02T04:59:42Z",
+  "note": "Channel IDs used exactly as supplied in the task prompt for all 8 channels. New videos found for PaulJLipsky (1), NickShirley (1), and TheTravelingClatt (5); no new videos for SandeepSwadia, Kanaju, futurepedia_io, natefriedman, and LibertyHangout in this window.",
   "channels": [
     {
-      "channel_name": "theAIsearch",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_name": "SandeepSwadia",
+      "channel_id": "UC4ZVkG3RQPzvZk7alIVjcCg",
+      "videos": []
+    },
+    {
+      "channel_name": "Kanaju",
+      "channel_id": "UCGS61aaitswZUJdEZGr6ogA",
       "videos": []
     },
     {
@@ -15,15 +20,15 @@
       "channel_id": "UCmeU2DYiVy80wMBGZzEWnbw",
       "videos": [
         {
-          "video_id": "vDYqh1FGrgQ",
-          "title": "AI News: Claude Duet Crushes; Amazing Grok Bot Updates; and NotebookLM Upgrade",
-          "published_at": "2026-10-23T13:00:11Z",
-          "url": "https://www.youtube.com/watch?v=vDYqh1FGrgQ",
-          "ai_tech_id": "Anthropic's new 'Claude Duet' feature, covered as the lead story alongside xAI's Grok Bot, OpenAI's ChatGPT, and Google's Gemini/NotebookLM in a multi-tool AI news roundup",
+          "video_id": "4VNXN1f-FJ8",
+          "title": "Big AI News: Huge Grok Bot Upgrade; Anthropic Spyware; and More!",
+          "published_at": "2027-01-01T14:00:35Z",
+          "url": "https://www.youtube.com/watch?v=4VNXN1f-FJ8",
+          "ai_technology": "Grok",
           "summary": [
-            "Paul J Lipsky opens this news-roundup episode with Claude Duet, Anthropic's newly launched feature, spending the first several minutes of the video breaking down what it is and what it means for Claude users before moving on to other vendors' updates.",
-            "The rest of the episode surveys the week's broader AI news: new Grok Bot capabilities (an action button, dedicated pages, and iPhone app integrations), ChatGPT updates (locked chats and slide generation), and Gemini/NotebookLM upgrades including a Google Sites export path, alongside a sponsored Wispr Flow dictation segment and a demo of using Claude Code to vibe-code a simpler TV remote interface.",
-            "Consistent with the channel's recurring news-digest format, the video stitches together competing vendors' releases into one chronological walkthrough with timestamps, positioning Claude Duet as this cycle's headline item while still giving roughly equal screen time to Grok, ChatGPT, and Gemini developments."
+            "Paul J Lipsky leads with the launch of Grok 5, walking through its benchmark scores, pricing and speed, and several demos built with it, including a browser-based San Francisco racing game, an explorable 3D Manhattan scene, and an underwater manta reef environment, before giving his own take on how the model compares to rivals.",
+            "He then covers two other AI stories: a Google/Gemini code-breach disclosed in an Alphabet SEC filing, and a report (picked up by Android Authority) alleging the Claude desktop app runs hidden device checks, which he frames in the video's title as \"Anthropic Spyware.\"",
+            "The video closes with a rapid-fire news segment and Lipsky's five predictions for AI in 2027, touching on smarter AI assistants, simpler apps, the pace of new model releases, AI-generated video, and coded 3D content, continuing the channel's recurring weekly AI news-roundup format."
           ]
         }
       ]
@@ -31,65 +36,101 @@
     {
       "channel_name": "futurepedia_io",
       "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+      "videos": []
+    },
+    {
+      "channel_name": "natefriedman",
+      "channel_id": "UCkZPmCUf37R_DZgKYH3duPg",
+      "videos": []
+    },
+    {
+      "channel_name": "NickShirley",
+      "channel_id": "UC2Uioh1tYQkNuHLSBpzdfCg",
       "videos": [
         {
-          "video_id": "eMFpzUYNv3o",
-          "title": "using Claude video generator to add captions and timestamps",
-          "published_at": "2026-10-23T18:42:53Z",
-          "url": "https://www.youtube.com/watch?v=eMFpzUYNv3o",
-          "ai_tech_id": "Anthropic's Claude, used to generate word-level SRT caption and timestamp files directly from an audio file, replacing a paid captioning service",
+          "video_id": "xSpPXNTamRY",
+          "title": "I Asked a Minnesota Daycare if Any Kids Were There at 2 PM",
+          "published_at": "2027-01-01T23:00:05Z",
+          "url": "https://www.youtube.com/watch?v=xSpPXNTamRY",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Futurepedia demonstrates a workflow for getting free, word-by-word captions by dropping an audio file into Claude and prompting it for a 'word level SRT transcript' that can be copy-pasted straight into a caption editor.",
-            "The video distinguishes between requesting a plain SRT, which times captions by line and suits longer videos, versus the word-level variant, which produces much larger files but gives tighter per-word timing better suited to short-form clips.",
-            "Framed as a way to stop paying for third-party captioning tools, the tutorial fits Futurepedia's recurring pattern of showing practical, cost-saving uses for Claude beyond chat or coding, with a pointer to a linked video covering the creator's broader free style/caption resource."
+            "Nick Shirley continues his investigative series on suspected fraud at Minnesota daycares, this time showing up at a facility in the middle of the afternoon to ask staff directly whether any children were actually present, testing his suspicion that some providers bill the state for care they aren't delivering.",
+            "The video follows the same on-camera confrontation format Shirley has used throughout the series: arriving unannounced, asking pointed questions of whoever is on site, and recording their response for viewers to judge.",
+            "It follows a run of related uploads from the prior days, including attempting to enroll a fictitious child and encountering a person with a gun outside another location, together building the broader pattern of Minnesota daycare fraud Shirley says he has been documenting."
           ]
         }
       ]
     },
     {
-      "channel_name": "nateherk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "channel_name": "LibertyHangout",
+      "channel_id": "UCQMb7c66tJ7Si8IrWHOgAPg",
       "videos": []
     },
     {
-      "channel_name": "simonscrapes",
-      "channel_id": "UCdCR4-uYOg5ju-IUuDnfnQA",
-      "videos": []
-    },
-    {
-      "channel_name": "sabrina_ramonov",
-      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_name": "TheTravelingClatt",
+      "channel_id": "UCVZAfsaiMUbv50gz9TvMrZQ",
       "videos": [
         {
-          "video_id": "d-IgmwcNhHI",
-          "title": "Make ChatGPT Sound More Human",
-          "published_at": "2026-10-23T19:00:25Z",
-          "url": "https://www.youtube.com/watch?v=d-IgmwcNhHI",
-          "ai_tech_id": "OpenAI's ChatGPT, directed with a saved style-instruction prompt (also described as applicable to Claude) designed to strip robotic phrasing such as em dashes from AI-generated writing",
+          "video_id": "xh2WQ8Rx6GQ",
+          "title": "Muslims MESSED Up By Harassing This Man For Eating On Ramadan In France!!!",
+          "published_at": "2027-01-01T23:24:27Z",
+          "url": "https://www.youtube.com/watch?v=xh2WQ8Rx6GQ",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov shares a technique for making ChatGPT's writing sound less robotic: saving a persistent style instruction in ChatGPT's preferences so the same voice guidance automatically applies across future chats rather than needing to be re-pasted each time.",
-            "The method asks users to tell the model which words and patterns sound unlike their own voice, supply examples of their own writing, and instruct it to self-check drafts before replying, with the shared prompt specifically telling the model to remove em dashes, a now-common tell of AI-generated text.",
-            "The video closes by directing viewers to a linked guide covering the full prompt for both ChatGPT and Claude, continuing the channel's pattern of giving creators copy-paste-ready prompt engineering tactics rather than a one-off generic tip."
+            "Tal Oran reacts to viral footage out of France showing a man eating during Ramadan being confronted by bystanders, framing the clip as bystanders harassing the man over his choice not to fast.",
+            "As with the channel's usual format, Oran narrates the clip in real time, adding his own running commentary and criticism of the people confronting the man.",
+            "The upload continues the channel's recurring focus on Ramadan-season incidents in Europe, part of a steady stream of similar clips Oran posts covering religious and cultural flashpoints abroad."
           ]
         },
         {
-          "video_id": "V-c8yDu4Rls",
-          "title": "6 Free Videos for 6 Life Skills",
-          "published_at": "2026-10-23T14:00:27Z",
-          "url": "https://www.youtube.com/watch?v=V-c8yDu4Rls",
-          "ai_tech_id": "A curated six-video learning path that includes Sabrina Ramonov's own 'Claude Cowork for Dummies 101' tutorial on Anthropic's Claude alongside non-AI confidence, branding, and business content",
+          "video_id": "wysbQU4WjIg",
+          "title": "Islamist Rioters NEVER Expected Dogs To Fight Back!!!",
+          "published_at": "2027-01-01T21:15:12Z",
+          "url": "https://www.youtube.com/watch?v=wysbQU4WjIg",
+          "ai_technology": "No AI technology",
           "summary": [
-            "Sabrina Ramonov curates a six-video 'path' meant to be watched in order, moving a viewer from general learning and confidence skills through AI productivity, money mindset, personal branding, and finally AI-business building.",
-            "The AI-specific step in the sequence links out to her own earlier video, 'Claude Cowork for Dummies 101,' positioned as the entry point for learning to use ChatGPT and Claude productively, flanked by her separate video on nine AI businesses that can be started with zero employees.",
-            "Rather than new instructional content of its own, the video functions as a curated syllabus stitching together prior uploads (her own and others') into a single recommended watch order, consistent with the channel's teach-first, resource-aggregation style."
+            "Tal Oran reacts to footage he describes as showing Islamist rioters confronted unexpectedly by dogs during unrest, narrating the clip as it plays.",
+            "The video follows the channel's standard reaction-commentary format rather than original reporting, with Oran's voiceover driving the framing of the events shown.",
+            "It fits the channel's recurring pattern of covering rioting and unrest abroad through reaction-style commentary videos."
+          ]
+        },
+        {
+          "video_id": "jvTMZrICqdc",
+          "title": "This Is Serious & Requires My Immediate Attention",
+          "published_at": "2027-01-01T18:25:12Z",
+          "url": "https://www.youtube.com/watch?v=jvTMZrICqdc",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran shares a short clip tied to an appearance on The Nissim Black Show, tagging that show in the description and presenting a moment from the conversation that he says demands serious attention.",
+            "The description links out to the full interview on a separate channel, indicating this upload functions as a highlight or teaser excerpt rather than fresh, standalone reporting.",
+            "It reflects the channel's recurring practice of cross-promoting appearances and interviews with other creators and shows."
+          ]
+        },
+        {
+          "video_id": "ETH6azT25V4",
+          "title": "Islamists Get LIFE-ENDING Lesson From Indian Police!",
+          "published_at": "2027-01-01T15:47:10Z",
+          "url": "https://www.youtube.com/watch?v=ETH6azT25V4",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran reacts to footage from India that he frames as showing police responding forcefully to people he identifies as Islamists.",
+            "As with the channel's other uploads, the video is a narrated reaction to existing footage rather than original on-the-ground reporting.",
+            "It fits the channel's recurring coverage of international incidents involving Islamist groups and law enforcement responses."
+          ]
+        },
+        {
+          "video_id": "G30cZknHU-g",
+          "title": "Lebanese Shocked To Find Out What Muslim Countries Did To Mizrahi Jews!",
+          "published_at": "2027-01-01T06:45:34Z",
+          "url": "https://www.youtube.com/watch?v=G30cZknHU-g",
+          "ai_technology": "No AI technology",
+          "summary": [
+            "Tal Oran shares street-interview-style footage of Lebanese individuals reacting upon learning about the historical treatment and expulsion of Mizrahi Jews from Muslim-majority countries.",
+            "The video uses a man-on-the-street format, showing subjects' live reactions to being told this history rather than Oran presenting it as a lecture.",
+            "It fits the channel's recurring interest in Middle Eastern history and tensions involving Jewish communities in Muslim-majority countries."
           ]
         }
       ]
-    },
-    {
-      "channel_name": "JeffSu",
-      "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
-      "videos": []
     }
   ]
 }
